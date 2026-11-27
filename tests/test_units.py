@@ -39,9 +39,10 @@ class TableTests(unittest.TestCase):
     if 'target' in row:self.assertTrue(row['target'],path)
 
 class PolicyTests(unittest.TestCase):
- def test_readme_does_not_claim_download(self):
+ def test_readme_points_to_release(self):
   text=(R/'README.md').read_text(encoding='utf-8')
-  self.assertIn('不提供预构建EXE/ZIP',text)
+  self.assertIn('/releases/tag/v0.3.1',text)
+  self.assertIn('Momodora3ZH_Setup.exe',text)
  def test_private_marker_absent_from_public_text(self):
   # Built by concatenation so this test never embeds a contributor's real path.
   markers=['D:'+chr(92)+'Steam'+'Library','C:'+chr(92)+'Users'+chr(92)]
