@@ -1,0 +1,155 @@
+[
+  {
+    "id": "T001",
+    "file": "data/levels/1-1.bin",
+    "source_offset_hex": "0xC89",
+    "kind": "tutorial",
+    "source": "Arrow Keys: Controls character",
+    "draft_zh_cn": "方向键：移动角色",
+    "review": "待核对游戏内显示宽度及惯用术语"
+  },
+  {
+    "id": "T002",
+    "file": "data/levels/1-1.bin",
+    "source_offset_hex": "0xCDF",
+    "kind": "tutorial",
+    "source": "A: Jump",
+    "draft_zh_cn": "A：跳跃",
+    "review": "待核对按键提示版式"
+  },
+  {
+    "id": "T003",
+    "file": "data/levels/1-3.bin",
+    "source_offset_hex": "0xF77",
+    "kind": "tutorial",
+    "source": "Down + A: Go through thin platforms",
+    "draft_zh_cn": "下 + A：穿过薄平台",
+    "review": "待核对按键提示及术语"
+  },
+  {
+    "id": "T004",
+    "file": "data/levels/1-3.bin",
+    "source_offset_hex": "0xFCD",
+    "kind": "tutorial",
+    "source": "Bells save your progress.#Press Up to interact with objects and NPCs.",
+    "draft_zh_cn": "钟声会保存进度。#按上方向键与物品和角色互动。",
+    "review": "保留 # 换行；NPC 暂译为角色，待核对操作"
+  },
+  {
+    "id": "T005",
+    "file": "data/levels/1-3A.bin",
+    "source_offset_hex": "0xC07",
+    "kind": "tutorial",
+    "source": "S: Melee attack#S (hold down): Ranged attack",
+    "draft_zh_cn": "S：近战攻击#按住 S：远程攻击",
+    "review": "保留 # 换行；待核对按键措辞"
+  },
+  {
+    "id": "T006",
+    "file": "data/levels/1-5.bin",
+    "source_offset_hex": "0xD23",
+    "kind": "tutorial_title",
+    "source": "-Traveller Tips!-",
+    "draft_zh_cn": "-旅人提示！-",
+    "review": "装饰符号及标题风格待核对"
+  },
+  {
+    "id": "T007",
+    "file": "data/levels/1-5.bin",
+    "source_offset_hex": "0xD3E",
+    "kind": "tutorial",
+    "source": "##Pressing A near a flower node allows you#to grapple it!##When grappling, hold the direction#you wish to jump to.",
+    "draft_zh_cn": "##在花朵节点附近按 A，#即可用钩索抓住它！##抓住后，按住你#想要跳跃的方向。",
+    "review": "保留 # 换行；flower node/grapple 译法待核对"
+  },
+  {
+    "id": "T008",
+    "file": "data/levels/1-6.bin",
+    "source_offset_hex": "0xCB8",
+    "kind": "tutorial",
+    "source": "Shift: Manage and equip items#Place items in slots for various effects",
+    "draft_zh_cn": "Shift：管理并装备物品#将物品放入槽位以获得不同效果",
+    "review": "保留 # 换行；槽位称呼待核对"
+  },
+  {
+    "id": "T009",
+    "file": "data/levels/1-6.bin",
+    "source_offset_hex": "0xD98",
+    "kind": "item_get",
+    "source": "Got Fairy Bottle!",
+    "draft_zh_cn": "获得了妖精瓶！",
+    "review": "物品专名待与一、二代及原设统一"
+  },
+  {
+    "id": "T010",
+    "file": "data/levels/1-7.bin",
+    "source_offset_hex": "0x15A1",
+    "kind": "item_get",
+    "source": "Got Speed Ring!",
+    "draft_zh_cn": "获得了速度戒指！",
+    "review": "物品专名待核对"
+  },
+  {
+    "id": "T011",
+    "file": "data/levels/2-5.bin",
+    "source_offset_hex": "0xFC9",
+    "kind": "item_get",
+    "source": "Got Dream Ring!",
+    "draft_zh_cn": "获得了梦境戒指！",
+    "review": "物品专名待核对"
+  },
+  {
+    "id": "T012",
+    "file": "data/levels/2-9C.bin",
+    "source_offset_hex": "0x679",
+    "kind": "item_get",
+    "source": "Got Summon Stone!",
+    "draft_zh_cn": "获得了召唤石！",
+    "review": "物品专名待核对"
+  },
+  {
+    "id": "T013",
+    "file": "data/levels/4-13.bin",
+    "source_offset_hex": "0xE9F",
+    "kind": "item_get",
+    "source": "Got Marine's Symbol!",
+    "draft_zh_cn": "获得了玛琳的象征！",
+    "review": "Marine 专名和 symbol 语义待结合剧情校订"
+  },
+  {
+    "id": "T014",
+    "file": "data/levels/5-5B.bin",
+    "source_offset_hex": "0x7F4",
+    "kind": "item_get",
+    "source": "Got Edea Statuette!",
+    "draft_zh_cn": "获得了伊迪娅小雕像！",
+    "review": "Edea 专名待确认"
+  },
+  {
+    "id": "T015",
+    "file": "data/levels/6-8.bin",
+    "source_offset_hex": "0xEB6",
+    "kind": "hint",
+    "source": "#####Chant 'MANTRA' for reward",
+    "draft_zh_cn": "#####吟唱“MANTRA”以获得奖励",
+    "review": "保留 # 换行及咒语原文"
+  },
+  {
+    "id": "T016",
+    "file": "data/levels/enddemo.bin",
+    "source_offset_hex": "0x363",
+    "kind": "demo_title",
+    "source": "-End of Demo Notice!-",
+    "draft_zh_cn": "-试玩结束提示！-",
+    "review": "标点/标题样式待核对"
+  },
+  {
+    "id": "T017",
+    "file": "data/levels/enddemo.bin",
+    "source_offset_hex": "0x382",
+    "kind": "demo_notice",
+    "source": "##Hello, thank you so much for playing.#I hope you enjoyed it.#Depending on the way you played,#another route might be available.#Try it if you want!##Feedback is greatly appreciated!!!#Until next time.",
+    "draft_zh_cn": "##你好，非常感谢你游玩本作。#希望你玩得开心。#根据你的游玩方式，#或许还能开启另一条路线。#有兴趣的话就去试试看吧！##非常期待你的反馈！！！#下次再见。",
+    "review": "保留 ##/# 换行；这是试玩结束说明，不代表已汉化完整游戏对白"
+  }
+]

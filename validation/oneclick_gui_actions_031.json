@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "tests": {
+    "busy_disables_path_check": true,
+    "original_check_gui": true,
+    "busy_disables_path_install": true,
+    "gui_install_succeeded": true,
+    "steam_copy_button_visible": true,
+    "steam_clipboard_exact_quoted_path": true,
+    "busy_disables_path_verify": true,
+    "gui_verify_succeeded": true,
+    "busy_disables_path_uninstall": true,
+    "gui_uninstall_succeeded": true,
+    "original_save_untouched": true,
+    "no_patch_left": true
+  },
+  "count": 12,
+  "gui_actions_real": true,
+  "uninstall_confirmation_mocked_for_test": true,
+  "game_launched": false,
+  "steam_actual_launch_tested": false,
+  "steam_config_modified": false
+}

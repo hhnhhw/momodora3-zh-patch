@@ -1,0 +1,325 @@
+{
+  "status": "draft_not_full_game_validated",
+  "entries": [
+    {
+      "source": "I wish you'd all disappear!!",
+      "target": "真希望你们全都消失！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Don't you have anything else to do?",
+      "target": "你们就没别的事可做吗？",
+      "kind": "dialogue"
+    },
+    {
+      "source": "I am just TRYING to live peacefully here GEEZZ",
+      "target": "我只是想在这里安静生活啊，真是的！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "just DISAPPEAR from my sight or else",
+      "target": "快从我眼前消失，不然的话——",
+      "kind": "dialogue"
+    },
+    {
+      "source": "I'll kill you for real or something!!",
+      "target": "我真的会杀了你哦！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Aaah!!",
+      "target": "啊啊！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "I've decided!!# I really hate you!!",
+      "target": "我决定了！！# 我真的讨厌你！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "I hate pretty much everyone from your",
+      "target": "你们村里的人我几乎都讨厌，",
+      "kind": "dialogue"
+    },
+    {
+      "source": "stupid little piece of grass village!!",
+      "target": "你们那个破烂的小村子！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "That's it!!!",
+      "target": "就是这样！！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "I don't even want to look at your face anymore!!",
+      "target": "我再也不想看到你的脸了！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Goodbye!! Adieu!",
+      "target": "再见！！永别了！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Disappear!",
+      "target": "消失吧！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Aaah!! I really hate you!! I really DO!!!",
+      "target": "啊啊！！我真的讨厌你！！真的！！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "omigosh I totally forgot I had to go",
+      "target": "天啊，我都忘了还得去",
+      "kind": "dialogue"
+    },
+    {
+      "source": "grab a new dress this is ALL YOUR FAULT!!",
+      "target": "买条新裙子，全都怪你！！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "And here I thought Momimi was useless as hell",
+      "target": "亏我还以为莫米米一点用都没有呢。",
+      "kind": "dialogue"
+    },
+    {
+      "source": "$Uaaah...$",
+      "target": "$呜啊……$",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Got Owl Badge!",
+      "target": "获得了猫头鹰徽章！",
+      "kind": "item_get"
+    },
+    {
+      "source": "Got Karstian Seed!",
+      "target": "获得了喀斯特种子！",
+      "kind": "item_get"
+    },
+    {
+      "source": "Got Slice of Shellfruit!",
+      "target": "获得了贝壳果切片！",
+      "kind": "item_get"
+    },
+    {
+      "source": "[A] confirm        [S] cancel",
+      "target": "[A] 确认    [S] 取消",
+      "kind": "ui"
+    },
+    {
+      "source": "Load File",
+      "target": "读取存档",
+      "kind": "ui"
+    },
+    {
+      "source": "Delete File",
+      "target": "删除存档",
+      "kind": "ui"
+    },
+    {
+      "source": "Options",
+      "target": "设置",
+      "kind": "ui"
+    },
+    {
+      "source": "Save time: ",
+      "target": "保存：",
+      "kind": "ui",
+      "dynamic_prefix": true
+    },
+    {
+      "source": "Total playtime: ",
+      "target": "时长：",
+      "kind": "ui",
+      "dynamic_prefix": true
+    },
+    {
+      "source": "Game completion: ",
+      "target": "进度：",
+      "kind": "ui",
+      "dynamic_prefix": true
+    },
+    {
+      "source": "ARE YOU SURE YOU WANT TO DELETE THIS FILE?#PRESS A TO CONFIRM AND S TO CANCEL.",
+      "target": "确定删除这个存档吗？#按 A 确认，按 S 取消。",
+      "kind": "ui",
+      "width": 240
+    },
+    {
+      "source": "Video Settings",
+      "target": "画面设置",
+      "kind": "ui"
+    },
+    {
+      "source": "Fullscreen",
+      "target": "全屏",
+      "kind": "ui"
+    },
+    {
+      "source": "Windowed x",
+      "target": "窗口 ×",
+      "kind": "ui",
+      "dynamic_prefix": true
+    },
+    {
+      "source": "Music Volume",
+      "target": "音乐音量",
+      "kind": "ui"
+    },
+    {
+      "source": "SFX Volume",
+      "target": "音效音量",
+      "kind": "ui"
+    },
+    {
+      "source": "Particles",
+      "target": "粒子效果",
+      "kind": "ui"
+    },
+    {
+      "source": "Screenshake",
+      "target": "画面震动",
+      "kind": "ui"
+    },
+    {
+      "source": "On",
+      "target": "开启",
+      "kind": "ui"
+    },
+    {
+      "source": "Off",
+      "target": "关闭",
+      "kind": "ui"
+    },
+    {
+      "source": "Configure Controls",
+      "target": "按键设置",
+      "kind": "ui"
+    },
+    {
+      "source": "Done!",
+      "target": "完成！",
+      "kind": "ui"
+    },
+    {
+      "source": "Apply Changes",
+      "target": "应用更改",
+      "kind": "ui"
+    },
+    {
+      "source": "Back",
+      "target": "返回",
+      "kind": "ui"
+    },
+    {
+      "source": "-Shop-",
+      "target": "-商店-",
+      "kind": "ui"
+    },
+    {
+      "source": "Here is today's menu:",
+      "target": "今日商品：",
+      "kind": "ui"
+    },
+    {
+      "source": "COST: ",
+      "target": "价格：",
+      "kind": "ui"
+    },
+    {
+      "source": "Hello hello!",
+      "target": "欢迎，欢迎！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Oh! Do you want that?",
+      "target": "哦！想买这个吗？",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Thanks~!#Anything else?",
+      "target": "谢谢惠顾～！#还需要什么？",
+      "kind": "dialogue"
+    },
+    {
+      "source": "You don't have enough money to#buy this...",
+      "target": "你的钱不够#买这个哦……",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Sorry, that item is not available!",
+      "target": "抱歉，这件商品卖完了！",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Maybe you are gonna#find something useful in this junk.",
+      "target": "说不定你能在这堆破烂里#找到有用的东西。",
+      "kind": "dialogue"
+    },
+    {
+      "source": "So, you want that?",
+      "target": "那么，你想买这个？",
+      "kind": "dialogue"
+    },
+    {
+      "source": "Much obliged...#Anything else?",
+      "target": "多谢……#还要别的吗？",
+      "kind": "dialogue"
+    },
+    {
+      "source": "#You do not have enough...",
+      "target": "#你的钱不够……",
+      "kind": "dialogue"
+    },
+    {
+      "source": "#That item is not available anymore...",
+      "target": "#那件商品已经卖完了……",
+      "kind": "dialogue"
+    },
+    {
+      "source": "BAD END",
+      "target": "坏结局",
+      "kind": "ui"
+    },
+    {
+      "source": "GAME DESIGN",
+      "target": "游戏设计",
+      "kind": "ui"
+    },
+    {
+      "source": "PROGRAMMING",
+      "target": "程序",
+      "kind": "ui"
+    },
+    {
+      "source": "ARTWORK",
+      "target": "美术",
+      "kind": "ui"
+    },
+    {
+      "source": "SOUND",
+      "target": "音乐与音效",
+      "kind": "ui"
+    },
+    {
+      "source": "DEBUGGING",
+      "target": "测试",
+      "kind": "ui"
+    },
+    {
+      "source": "SPECIAL THANKS",
+      "target": "特别鸣谢",
+      "kind": "ui"
+    },
+    {
+      "source": "CHARACTERS",
+      "target": "登场角色",
+      "kind": "ui"
+    }
+  ]
+}

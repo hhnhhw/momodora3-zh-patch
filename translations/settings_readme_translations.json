@@ -1,0 +1,205 @@
+{
+  "status": "draft_not_full_game_validated",
+  "entries": [
+    {
+      "path": "readme.txt",
+      "line_range": [
+        3,
+        3
+      ],
+      "kind": "byline",
+      "source": "created by rdein - bombservice.com",
+      "target": "由 rdein 制作 - bombservice.com"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        6,
+        6
+      ],
+      "kind": "heading",
+      "source": "ABOUT",
+      "target": "游戏简介"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        7,
+        8
+      ],
+      "kind": "about",
+      "source": "First of all, thank you for buying this game. MOMODORA III is a 2D action platformer game and the sequel to MOMODORA II. \nIt's not necessary to play through the previous games to enjoy this one, though. ",
+      "target": "首先，感谢你购买本作！《莫莫多拉 III》是一款 2D 平台动作游戏，也是《莫莫多拉 II》的续作。\n即使没玩过前作，也可以直接体验本作。"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        10,
+        10
+      ],
+      "kind": "story_premise",
+      "source": "The game story's revolves around sudden weird apparitions at the village of KoHo. The people of the village send two priestesses, Momo and Dora, to investigate the matter.",
+      "target": "科霍村突然出现异象。村民派出两位巫女——莫莫和朵拉——前去调查。"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        14,
+        14
+      ],
+      "kind": "heading",
+      "source": "CONTROLS",
+      "target": "操作说明"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        15,
+        16
+      ],
+      "kind": "controls_note",
+      "source": "You can use either a gamepad or a keyboard.\nThe gamepad settings can be changed in \"momo.config.ini\"!",
+      "target": "本作支持手柄和键盘操作。\n可在 \"momo.config.ini\" 中修改手柄设置。"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        18,
+        24
+      ],
+      "kind": "controls",
+      "source": "Arrows - move\nA - jump\nS - weapon\nS (hold down) - ranged weapon\nShift - inventory\nEnter - pause\nEsc - quit",
+      "target": "方向键 - 移动\nA - 跳跃\nS - 使用武器\n长按 S - 使用远程武器\nShift - 物品栏\nEnter - 暂停\nEsc - 退出"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        27,
+        27
+      ],
+      "kind": "credits_heading",
+      "source": "CREDITS",
+      "target": "制作人员"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        28,
+        28
+      ],
+      "kind": "credits_heading",
+      "source": "code:",
+      "target": "程序："
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        29,
+        31
+      ],
+      "kind": "credits_retained",
+      "source": "pkbt\nrdein\nhernan",
+      "target": "pkbt\nrdein\nhernan"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        33,
+        33
+      ],
+      "kind": "credits_heading",
+      "source": "artwork:",
+      "target": "美术："
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        34,
+        35
+      ],
+      "kind": "credits_retained",
+      "source": "rdein\nhernan",
+      "target": "rdein\nhernan"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        37,
+        37
+      ],
+      "kind": "credits_heading",
+      "source": "music and sound:",
+      "target": "音乐与音效："
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        38,
+        40
+      ],
+      "kind": "credits_retained",
+      "source": "danielle strauss (hellkite drake)\nelektrobear\nrdein",
+      "target": "danielle strauss (hellkite drake)\nelektrobear\nrdein"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        42,
+        42
+      ],
+      "kind": "credits_heading",
+      "source": "thanks to these people for providing me with the tools to make the game:",
+      "target": "感谢以下各位为我提供游戏制作工具："
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        43,
+        49
+      ],
+      "kind": "credits_retained",
+      "source": "drpetter (sfxr)\nhalo shg (cleanmem dll)\nlabbed (labchirp)\nmatt thorson (grandma engine)\nmark overmars (game maker 7)\ntsg1zzn (supersound dll)\nxfixium (gmare)",
+      "target": "drpetter (sfxr)\nhalo shg (cleanmem dll)\nlabbed (labchirp)\nmatt thorson (grandma engine)\nmark overmars (game maker 7)\ntsg1zzn (supersound dll)\nxfixium (gmare)"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        51,
+        51
+      ],
+      "kind": "credits_heading",
+      "source": "special thanks to these people who provide me support and inspiration :)",
+      "target": "特别感谢以下各位给予我的支持和灵感 :)"
+    },
+    {
+      "path": "readme.txt",
+      "line_range": [
+        52,
+        63
+      ],
+      "kind": "credits_retained",
+      "source": "amom teixeira\ncode\nkitteneater\nmagdev\nmarty\nmurilo m.\nmushbuh\nnatsumeneko\nsesamecake\nslow\nthernz\ntuyoki",
+      "target": "amom teixeira\ncode\nkitteneater\nmagdev\nmarty\nmurilo m.\nmushbuh\nnatsumeneko\nsesamecake\nslow\nthernz\ntuyoki"
+    },
+    {
+      "path": "momo.config.ini",
+      "line_range": [
+        2,
+        2
+      ],
+      "kind": "config_heading",
+      "source": "Game Settings",
+      "target": "游戏设置"
+    },
+    {
+      "path": "momo.config.ini",
+      "line_range": [
+        3,
+        3
+      ],
+      "kind": "config_comment",
+      "source": "\tHere you can edit sound volume and the resolution of the game screen.",
+      "target": "\t在这里可以调整音量和游戏画面的分辨率。"
+    }
+  ]
+}

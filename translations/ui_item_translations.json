@@ -1,0 +1,649 @@
+{
+  "status": "draft_not_full_game_validated",
+  "entries": [
+    {
+      "id": "ITN-02",
+      "kind": "item_name",
+      "source": "-Owl Badge-",
+      "target": "-猫头鹰徽章-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-03",
+      "kind": "item_name",
+      "source": "-Flower Pot-",
+      "target": "-花盆-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-04",
+      "kind": "item_name",
+      "source": "-Love Letter-",
+      "target": "-情书-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-05",
+      "kind": "item_name",
+      "source": "-Speed Ring-",
+      "target": "-速度戒指-",
+      "script_names": [
+        "get_item_name"
+      ],
+      "notes": "源码注释称此名称为占位文本；译名为临时草案。"
+    },
+    {
+      "id": "ITN-07",
+      "kind": "item_name",
+      "source": "-Maple Leaf-",
+      "target": "-枫叶-",
+      "script_names": [
+        "get_item_name"
+      ],
+      "notes": "Leaf 术语基准为“叶子”；此处用自然词“枫叶”。"
+    },
+    {
+      "id": "ITN-08",
+      "kind": "item_name",
+      "source": "-Fish Key-",
+      "target": "-鱼钥匙-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-09",
+      "kind": "item_name",
+      "source": "-Fairy Bottle-",
+      "target": "-妖精瓶-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-10",
+      "kind": "item_name",
+      "source": "-Dream Ring-",
+      "target": "-梦之戒指-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-12",
+      "kind": "item_name",
+      "source": "-Ceremonial Fabric-",
+      "target": "-仪式布料-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-13",
+      "kind": "item_name",
+      "source": "-Karstian Seed-",
+      "target": "-喀斯特种子-",
+      "script_names": [
+        "get_item_name"
+      ],
+      "notes": "Karst 专名音译暂用“喀斯特”。"
+    },
+    {
+      "id": "ITN-14",
+      "kind": "item_name",
+      "source": "-Golden Flower-",
+      "target": "-金色之花-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-15",
+      "kind": "item_name",
+      "source": "-Bomb Spell-",
+      "target": "-炸弹法术-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-18",
+      "kind": "item_name",
+      "source": "-Summon Stone-",
+      "target": "-召唤石-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-19",
+      "kind": "item_name",
+      "source": "-Star Magnet-",
+      "target": "-星之磁铁-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-20",
+      "kind": "item_name",
+      "source": "-Marine's Symbol-",
+      "target": "-玛琳的徽记-",
+      "script_names": [
+        "get_item_name"
+      ],
+      "notes": "Marine 专名音译暂用“玛琳”。"
+    },
+    {
+      "id": "ITN-21",
+      "kind": "item_name",
+      "source": "-Money Bomb-",
+      "target": "-金钱炸弹-",
+      "script_names": [
+        "get_item_name"
+      ]
+    },
+    {
+      "id": "ITN-22",
+      "kind": "item_name",
+      "source": "-Slice of Shellfruit-",
+      "target": "-贝壳果切片-",
+      "script_names": [
+        "get_item_name"
+      ],
+      "notes": "Shellfruit 暂译“贝壳果”。"
+    },
+    {
+      "id": "ITN-23",
+      "kind": "item_name",
+      "source": "-Edea Statuette-",
+      "target": "-伊迪娅雕像-",
+      "script_names": [
+        "get_item_name"
+      ],
+      "notes": "Edea 专名音译暂用“伊迪娅”。"
+    },
+    {
+      "id": "ITD-02",
+      "kind": "item_desc",
+      "source": "No effect when equipped.&Poetelia, due to her efforts, was granted this badge by the Centipede Queen herself.",
+      "target": "装备后无效果。&波特莉娅尽心效力，#获蜈蚣女王亲自授予此徽章。",
+      "script_names": [
+        "get_item_desc"
+      ],
+      "notes": "Poetelia 为暂定音译；保留 & 页面分隔。"
+    },
+    {
+      "id": "ITD-03",
+      "kind": "item_desc",
+      "source": "A memento of the city.",
+      "target": "一件纪念这座城市的信物。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-04",
+      "kind": "item_desc",
+      "source": "Effect: heals you whenever an enemy dies.",
+      "target": "效果：每当敌人死亡，#你就会恢复生命。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-05",
+      "kind": "item_desc",
+      "source": "Effect: faster walking, but take twice as much damage from enemies.&A ring cursed by ancient magic.#The Lethargic Monk, a sluggish man, created this ring to ease his travels.",
+      "target": "效果：移动加快，#但受到的敌人伤害加倍。&一枚受古代魔法诅咒的戒指。#迟缓的僧侣为了方便出行，#制作了这枚戒指。",
+      "script_names": [
+        "get_item_desc"
+      ],
+      "notes": "保留原有 # 与 &，加 # 供短行排版。"
+    },
+    {
+      "id": "ITD-07",
+      "kind": "item_desc",
+      "source": "The sacred leaf weapon passed down through generations.",
+      "target": "世代相传的神圣叶子武器。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-08",
+      "kind": "item_desc",
+      "source": "Opens the door to Old Madryn.#No effect when equipped.&Madryn was once the pristine capital of a fish tribe.#Now, only spirits roam through its streets.",
+      "target": "打开通往旧马德林之门。#装备后无效果。&马德林曾是鱼族#洁净无瑕的首都。#如今街上只剩幽灵徘徊。",
+      "script_names": [
+        "get_item_desc"
+      ],
+      "notes": "Madryn 暂译“马德林”；保留两处 # 和 &。"
+    },
+    {
+      "id": "ITD-09",
+      "kind": "item_desc",
+      "source": "Effect: heals when you are low on health.&A fairy in a bottle.",
+      "target": "效果：生命值较低时恢复生命。&瓶中妖精。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-10",
+      "kind": "item_desc",
+      "source": "Effect: double defense and more invincibility time.&A fabled ring.#Its engraving, however, was ruined by the work of time.",
+      "target": "效果：防御力加倍，#无敌时间也会增加。&传说中的戒指。#然而，岁月侵蚀了#戒指上的铭文。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-12",
+      "kind": "item_desc",
+      "source": "Effect: attack +400% when in low health.&Simple fabric used by Kohonese priestesses in their monthly rituals.",
+      "target": "效果：生命值较低时，#攻击力提高 400%。&科霍巫女在每月仪式中#使用的朴素布料。",
+      "script_names": [
+        "get_item_desc"
+      ],
+      "notes": "KoHo 统一译作“科霍”；保留 &。"
+    },
+    {
+      "id": "ITD-13",
+      "kind": "item_desc",
+      "source": "No effect when equipped.&In the arid land of Karst, few are the locations where these seeds are able to grow.&A very rare breed, it is capable of distorting time, leading to unknown destinies.",
+      "target": "装备后无效果。&在干旱的喀斯特之地，#这种种子几乎无处生长。&这种种子极其稀有，#能够扭曲时间，#引向未知的命运。",
+      "script_names": [
+        "get_item_desc"
+      ],
+      "notes": "保留两个 & 页面分隔；Karst 暂译“喀斯特”。"
+    },
+    {
+      "id": "ITD-14",
+      "kind": "item_desc",
+      "source": "Effect: enemies drop twice as much money.",
+      "target": "效果：敌人掉落的金钱加倍。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-15",
+      "kind": "item_desc",
+      "source": "Effect: makes your paper seals explode.",
+      "target": "效果：让你的纸符爆炸。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-18",
+      "kind": "item_desc",
+      "source": "Effect: calls a helper ghost.",
+      "target": "效果：召唤一只幽灵帮手。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-19",
+      "kind": "item_desc",
+      "source": "Effect: strongly attracts money.",
+      "target": "效果：强力吸引金钱。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-20",
+      "kind": "item_desc",
+      "source": "Effect: replaces your charge attack with a special move.&Emblem of the knights of Cashias.#Upon losing their leader, they were set to wander across new lands.",
+      "target": "效果：以特殊招式代替蓄力攻击。&卡西亚斯骑士团的徽记。#失去领袖后，他们便在#新的土地上四处漂泊。",
+      "script_names": [
+        "get_item_desc"
+      ],
+      "notes": "Cashias 专名暂译“卡西亚斯”；保留 &。"
+    },
+    {
+      "id": "ITD-21",
+      "kind": "item_desc",
+      "source": "Effect: money explodes, damaging nearby enemies.",
+      "target": "效果：使金钱爆炸，#伤害周围的敌人。",
+      "script_names": [
+        "get_item_desc"
+      ]
+    },
+    {
+      "id": "ITD-22",
+      "kind": "item_desc",
+      "source": "Effect: power-ups your Magic Leaf.&The legendary fruit said to be the cause of flourishment in the land of KoHo.#Its mysterious power is able to create anything, even life.",
+      "target": "效果：强化你的魔法叶子。&传说这种果实令科霍大地#繁荣昌盛。#它的神秘力量甚至能#创造任何事物，包括生命。",
+      "script_names": [
+        "get_item_desc"
+      ],
+      "notes": "Leaf 统一译作“叶子”；KoHo 译作“科霍”；保留 &。"
+    },
+    {
+      "id": "ITD-23",
+      "kind": "item_desc",
+      "source": "Effect: leaves a trail of poison in your charged attack.&Edea sinned by betraying the Centipede Queen, and attempted to murder her.#Even so, she gained a following, carriers of this statuette.",
+      "target": "效果：蓄力攻击会留下毒迹。&伊迪娅背叛蜈蚣女王，#并企图杀害她，犯下重罪。#即便如此，她仍有追随者，#他们供奉着这尊雕像。",
+      "script_names": [
+        "get_item_desc"
+      ],
+      "notes": "Edea 专名暂译“伊迪娅”；保留 &。"
+    },
+    {
+      "id": "SHN-01",
+      "kind": "shop_item_name",
+      "source": "Morning Glory",
+      "target": "牵牛花",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ],
+      "notes": "源码注释将该商品称作 grappling flower；此处名称暂译“牵牛花”。"
+    },
+    {
+      "id": "SHN-02",
+      "kind": "shop_item_name",
+      "source": "Summon Stone",
+      "target": "召唤石",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHN-03",
+      "kind": "shop_item_name",
+      "source": "Fairy Bottle",
+      "target": "妖精瓶",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHN-04",
+      "kind": "shop_item_name",
+      "source": "Love Letter",
+      "target": "情书",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHN-05",
+      "kind": "shop_item_name",
+      "source": "Star Magnet",
+      "target": "星之磁铁",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHN-06",
+      "kind": "shop_item_name",
+      "source": "Bomb Spell",
+      "target": "炸弹法术",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHN-07",
+      "kind": "shop_item_name",
+      "source": "Ceremonial Fabric",
+      "target": "仪式布料",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHN-08",
+      "kind": "shop_item_name",
+      "source": "Golden Flower",
+      "target": "金色之花",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHN-09",
+      "kind": "shop_item_name",
+      "source": "Money Bomb",
+      "target": "金钱炸弹",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-01",
+      "kind": "shop_item_desc",
+      "source": "A cheap grappling flower!#It's cute!!!",
+      "target": "便宜的钩索花！#超可爱！！！",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-02",
+      "kind": "shop_item_desc",
+      "source": "A Summon Stone!#Equip it to call a helper ghost.",
+      "target": "一块召唤石！#装备后即可召来幽灵帮手。",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-03",
+      "kind": "shop_item_desc",
+      "source": "A Fairy Bottle!#This item will aid you#if you're low on health.",
+      "target": "一只妖精瓶！#生命值较低时，#它会助你一臂之力。",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ],
+      "notes": "同一 source 在多个商店区出现，已按 source 去重。"
+    },
+    {
+      "id": "SHD-04",
+      "kind": "shop_item_desc",
+      "source": "The Love Letter is a special item!!#It'll heal you when you defeat an#enemy!",
+      "target": "这是一封特别的情书！！#击败敌人后，#它会为你恢复生命！",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ],
+      "notes": "同一 source 在多个商店区出现，已按 source 去重。"
+    },
+    {
+      "id": "SHD-05",
+      "kind": "shop_item_desc",
+      "source": "This item, when equipped, makes money#heavily attracted to you!",
+      "target": "装备后，金钱会被你#深深吸引！",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-06",
+      "kind": "shop_item_desc",
+      "source": "#A Bomb Spell...",
+      "target": "#炸弹法术……",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-07",
+      "kind": "shop_item_desc",
+      "source": "A Fairy Bottle...#This item will aid you#if you're low on health.",
+      "target": "妖精瓶……#生命值较低时，#它会助你一臂之力。",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-08",
+      "kind": "shop_item_desc",
+      "source": "A special Ceremonial Fabric!#It'll boost your attack when#you are low in health.",
+      "target": "一块特别的仪式布料！#生命值较低时，#它能提升你的攻击力。",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-09",
+      "kind": "shop_item_desc",
+      "source": "A Golden Flower!#With this, enemies will drop twice as#much money...!!",
+      "target": "一朵金色之花！#有了它，敌人掉落的#金钱将会加倍……！！",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-10",
+      "kind": "shop_item_desc",
+      "source": "A Bomb Spell!#It makes your paper seals explosive!",
+      "target": "一个炸弹法术！#能让你的纸符爆炸！",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "SHD-11",
+      "kind": "shop_item_desc",
+      "source": "The Money Bomb!#It makes money explode, damaging#nearby enemies!",
+      "target": "金钱炸弹！#让金钱爆炸，伤害#附近的敌人！",
+      "script_names": [
+        "Osasu_CREATE_EV"
+      ]
+    },
+    {
+      "id": "UI-01",
+      "kind": "ui_label",
+      "source": "Select:",
+      "target": "选择：",
+      "script_names": [
+        "save_menu"
+      ]
+    },
+    {
+      "id": "UI-02",
+      "kind": "ui_label",
+      "source": "#Your progress has been saved.",
+      "target": "#进度已保存。",
+      "script_names": [
+        "save_menu"
+      ],
+      "notes": "保留源码开头的 # 换行标记。"
+    },
+    {
+      "id": "UI-03",
+      "kind": "ui_label",
+      "source": "Save",
+      "target": "保存",
+      "script_names": [
+        "dialogbox",
+        "save_menu"
+      ]
+    },
+    {
+      "id": "UI-04",
+      "kind": "ui_label",
+      "source": "Warp",
+      "target": "传送",
+      "script_names": [
+        "dialogbox",
+        "save_menu"
+      ]
+    },
+    {
+      "id": "UI-05",
+      "kind": "ui_label",
+      "source": "Yes",
+      "target": "是",
+      "script_names": [
+        "dialogbox"
+      ]
+    },
+    {
+      "id": "UI-06",
+      "kind": "ui_label",
+      "source": "No",
+      "target": "否",
+      "script_names": [
+        "dialogbox"
+      ]
+    },
+    {
+      "id": "RM-01",
+      "kind": "warp_room_name",
+      "source": "Ishlith Shrine",
+      "target": "伊什利斯神殿",
+      "script_names": [
+        "save_menu"
+      ],
+      "notes": "音译草案。"
+    },
+    {
+      "id": "RM-02",
+      "kind": "warp_room_name",
+      "source": "Old Madryn",
+      "target": "旧马德林",
+      "script_names": [
+        "save_menu"
+      ],
+      "notes": "音译草案。"
+    },
+    {
+      "id": "RM-03",
+      "kind": "warp_room_name",
+      "source": "Dim Hideout",
+      "target": "幽暗藏身处",
+      "script_names": [
+        "save_menu"
+      ]
+    },
+    {
+      "id": "RM-04",
+      "kind": "warp_room_name",
+      "source": "Belltower Garden",
+      "target": "钟楼花园",
+      "script_names": [
+        "save_menu"
+      ]
+    },
+    {
+      "id": "RM-05",
+      "kind": "warp_room_name",
+      "source": "Artemisia's Grave",
+      "target": "阿尔忒弥西亚之墓",
+      "script_names": [
+        "save_menu"
+      ],
+      "notes": "Artemisia 音译草案。"
+    },
+    {
+      "id": "RM-06",
+      "kind": "warp_room_name",
+      "source": "Hell",
+      "target": "地狱",
+      "script_names": [
+        "save_menu"
+      ]
+    },
+    {
+      "id": "RM-07",
+      "kind": "warp_room_name",
+      "source": "Distortion in Time",
+      "target": "时空扭曲",
+      "script_names": [
+        "save_menu"
+      ]
+    }
+  ]
+}

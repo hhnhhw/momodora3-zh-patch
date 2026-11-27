@@ -1,0 +1,42 @@
+{
+  "status": "startup_menu_character_tutorial_smoke_passed",
+  "candidate": "candidate_03",
+  "patch_id": "momodora3-zh-preview-0.3",
+  "exe_sha256": "2254eab0503331aafa9317167c32322f72aa7b0396719878f7bd3c358d492f98",
+  "window_ready_seconds": 8.52,
+  "elapsed_seconds": 39.14,
+  "peak_private_bytes": 484171776,
+  "game_error": null,
+  "own_pid_closed": true,
+  "verified_visible_text": [
+    "空存档",
+    "读取存档",
+    "删除存档",
+    "设置",
+    "选择角色",
+    "选择难度",
+    "方向键：移动角色"
+  ],
+  "ocr_note": "Character Momo name was uncertain to OCR; target table spells 莫莫. No full dialogue/inventory verification.",
+  "unverified": [
+    "dialogue_layout_and_reveal",
+    "inventory_and_shop",
+    "missing_asset_fallback_runtime",
+    "full_playthrough",
+    "other_hardware"
+  ],
+  "screenshots_not_published": [
+    {
+      "local_capture": "step_03.png",
+      "sha256": "a106877f338c16495af80f147ba45bdb5c92e4175b2cd646d605fa495abd0f65"
+    },
+    {
+      "local_capture": "step_05.png",
+      "sha256": "24b371925d951c2a58c967ae292d4b42ac4d75c16312c069ff6033119f771c1f"
+    },
+    {
+      "local_capture": "step_08.png",
+      "sha256": "4ea227b750f0da41b9892835c831d75d6c79d00f08a4e585e23173c559a01388"
+    }
+  ]
+}

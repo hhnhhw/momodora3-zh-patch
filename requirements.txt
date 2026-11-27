@@ -1,0 +1,2 @@
+# Only needed to build atlases locally; the already-built single EXE does not need this.
+Pillow>=12,<13

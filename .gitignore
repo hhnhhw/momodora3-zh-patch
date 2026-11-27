@@ -1,0 +1,36 @@
+# Private/local build products: NEVER commit full games or generated installers.
+/build/
+/dist/
+/.venv/
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.gmk
+*.gm81
+*.bin
+*.zip
+*.png
+*.gif
+*.jpg
+*.jpeg
+*.wav
+*.ogg
+*.mp3
+*.ttf
+*.otf
+*.ttc
+*.spec
+.env
+.env.*
+*credential*
+*token*
+# Raw game data, saves and reverse-engineering exports
+/data/
+/runtime_*/
+/isolated_copy/
+/all_gml_scripts.json
+/extracted_script_candidates.json
+/gml_script_inventory.json
+/baseline_manifest.json
+/CURRENT_CHECKPOINT.md

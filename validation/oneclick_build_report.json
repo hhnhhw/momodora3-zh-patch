@@ -1,0 +1,18 @@
+{
+  "product": "Momodora III Chinese preview one-click installer",
+  "installer_version": "0.3.1",
+  "payload_version": "0.3",
+  "file": "Momodora3ZH_Setup.exe",
+  "size_bytes": 11488673,
+  "sha256": "985ef9251f2a029ac27fab8e96afbc2f6187632577b622f686a848f61918b2f7",
+  "architecture": "x64",
+  "one_file": true,
+  "python_required_on_target": false,
+  "offline": true,
+  "auto_game_launch": false,
+  "code_signed": false,
+  "python": "3.12.6",
+  "pyinstaller": "6.22.3",
+  "game_runtime_new_tests": false,
+  "binary_not_published": true
+}

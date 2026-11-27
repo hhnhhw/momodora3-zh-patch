@@ -1,0 +1,19 @@
+{
+  "status": "passed_offline_not_game_runtime",
+  "tests": {
+    "install_success": true,
+    "exe_matches_offline_candidate": true,
+    "receipt_verifies": true,
+    "reinstall_refuses_overwrite": true,
+    "modified_file_prevents_all_uninstall": true,
+    "uninstall_removes_patch_only": true,
+    "original_test_exe_unchanged": true,
+    "wrong_version_refused": true,
+    "foreign_exe_preserved": true,
+    "installation_exe_unchanged": true,
+    "no_game_binaries_in_package": true
+  },
+  "count": 11,
+  "game_launched": false,
+  "original_exe_sha256": "92b8d11d3ce224b0339c315337fd47d37dcc42061de86c1855e601cca73b01ba"
+}

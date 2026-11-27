@@ -1,0 +1,3226 @@
+{
+  "status": "draft_not_full_game_validated",
+  "entries": [
+    {
+      "kind": "bossname",
+      "source": "Momodora",
+      "target": "Momodora",
+      "script_names": [
+        "events_make"
+      ],
+      "script_indices": [
+        17
+      ],
+      "notes": "游戏名称按要求保留原文；非漏译。",
+      "id": "DLG001"
+    },
+    {
+      "kind": "name",
+      "source": "Hell",
+      "target": "冥界",
+      "script_names": [
+        "player_step"
+      ],
+      "script_indices": [
+        57
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG002"
+    },
+    {
+      "kind": "text",
+      "source": "Hey|||.|||.|||.||| Momo?",
+      "target": "喂|||.|||.|||.||| 莫莫？",
+      "script_names": [
+        "dialog_test",
+        "party_txt"
+      ],
+      "script_indices": [
+        138,
+        149
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。 保留管线分组、控制段空格及结巴/停顿效果。",
+      "id": "DLG003"
+    },
+    {
+      "kind": "text",
+      "source": "How are things?",
+      "target": "最近怎么样？",
+      "script_names": [
+        "dialog_test"
+      ],
+      "script_indices": [
+        138
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG004"
+    },
+    {
+      "kind": "text",
+      "source": ".|||.|||.|||",
+      "target": ".|||.|||.|||",
+      "script_names": [
+        "dialog_test"
+      ],
+      "script_indices": [
+        138
+      ],
+      "notes": "纯标点/停顿原样保留，非漏译。测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG005"
+    },
+    {
+      "kind": "text",
+      "source": "Are you okay Momo?||||||#You don't look too well...",
+      "target": "莫莫，你还好吗？||||||#你看起来不太舒服...",
+      "script_names": [
+        "dialog_test"
+      ],
+      "script_indices": [
+        138
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG006"
+    },
+    {
+      "kind": "text",
+      "source": "...",
+      "target": "...",
+      "script_names": [
+        "dialog_test",
+        "txt_kaho2"
+      ],
+      "script_indices": [
+        138,
+        429
+      ],
+      "notes": "纯标点/停顿原样保留，非漏译。测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG007"
+    },
+    {
+      "kind": "text",
+      "source": "..................",
+      "target": "..................",
+      "script_names": [
+        "dialog_test"
+      ],
+      "script_indices": [
+        138
+      ],
+      "notes": "纯标点/停顿原样保留，非漏译。测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG008"
+    },
+    {
+      "kind": "text",
+      "source": "....................................",
+      "target": "....................................",
+      "script_names": [
+        "dialog_test"
+      ],
+      "script_indices": [
+        138
+      ],
+      "notes": "纯标点/停顿原样保留，非漏译。测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG009"
+    },
+    {
+      "kind": "text",
+      "source": "#...",
+      "target": "#...",
+      "script_names": [
+        "dialog_test",
+        "txt_bakshop"
+      ],
+      "script_indices": [
+        138,
+        235
+      ],
+      "notes": "纯标点/停顿原样保留，非漏译。测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG010"
+    },
+    {
+      "kind": "text",
+      "source": "Huh, okay.",
+      "target": "呃，好吧。",
+      "script_names": [
+        "dialog_test"
+      ],
+      "script_indices": [
+        138
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG011"
+    },
+    {
+      "kind": "text",
+      "source": "Above the brilliant peaks and swirling clouds#lives the Goddess whose illuminance forever protects.",
+      "target": "辉煌群峰之上，流云回旋之间，#女神长居于此，永以光辉庇佑。",
+      "script_names": [
+        "txt_kaho"
+      ],
+      "script_indices": [
+        147
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG012"
+    },
+    {
+      "kind": "text",
+      "source": "The gentle flowers to the honorable priest,#our Goddess Kaho's bright light shelters all.",
+      "target": "从柔弱花朵，到尊贵祭司，#女神卡霍的光辉庇佑万物。",
+      "script_names": [
+        "txt_kaho"
+      ],
+      "script_indices": [
+        147
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 Kaho暂译卡霍，与KoHo科霍区分。",
+      "id": "DLG013"
+    },
+    {
+      "kind": "text",
+      "source": "From the forsaken darkness, when all danger nears,#the Goddess, worthy of worship, gives us worth to live.",
+      "target": "遗弃之暗中，纵使危难迫近，#应受敬拜的女神赐予生命意义。",
+      "script_names": [
+        "txt_kaho"
+      ],
+      "script_indices": [
+        147
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG014"
+    },
+    {
+      "kind": "text",
+      "source": "Guess what?",
+      "target": "你猜怎么着？",
+      "script_names": [
+        "party_txt"
+      ],
+      "script_indices": [
+        149
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG015"
+    },
+    {
+      "kind": "text",
+      "source": "Dora has joined your party!",
+      "target": "朵拉加入了队伍！",
+      "script_names": [
+        "party_txt",
+        "txt_yes"
+      ],
+      "script_indices": [
+        149,
+        153
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG016"
+    },
+    {
+      "kind": "text",
+      "source": "Oh, so you do like me!",
+      "target": "哦，原来你喜欢我呀！",
+      "script_names": [
+        "txt_yes"
+      ],
+      "script_indices": [
+        153
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG017"
+    },
+    {
+      "kind": "text",
+      "source": "You.|||.|||.||||||||| don't like me?|||||||||#A||w||w||w||w||w||.|||.|||.|||",
+      "target": "你.|||.|||.||||||||| 不喜欢我？|||||||||#呜||呜||呜||呜||呜||呜||.|||.|||.|||",
+      "script_names": [
+        "txt_no"
+      ],
+      "script_indices": [
+        154
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 保留管线分组、控制段空格及结巴/停顿效果。",
+      "id": "DLG018"
+    },
+    {
+      "kind": "text",
+      "source": "Let's go!",
+      "target": "走吧！",
+      "script_names": [
+        "txt_doraidle"
+      ],
+      "script_indices": [
+        155
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG019"
+    },
+    {
+      "kind": "text",
+      "source": "What is it, Momo?",
+      "target": "怎么了，莫莫？",
+      "script_names": [
+        "txt_doraidle"
+      ],
+      "script_indices": [
+        155
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG020"
+    },
+    {
+      "kind": "text",
+      "source": "#Gasp!||||||",
+      "target": "#呀！||||||",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG021"
+    },
+    {
+      "kind": "text",
+      "source": "#A Kohonese girl?#I can't believe it!",
+      "target": "#科霍来的姑娘？#真不敢相信！",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG022"
+    },
+    {
+      "kind": "text",
+      "source": "It's a pleasure, Momo!#I'm Melilot, an intern from the#Merry GO! History Institute.",
+      "target": "很高兴认识你，莫莫！#我叫梅莉洛特，是#Merry GO!历史研究所的实习生。",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 Melilot暂译梅莉洛特；机构名Merry GO!暂保留，非作者署名。",
+      "id": "DLG023"
+    },
+    {
+      "kind": "text",
+      "source": "It's a pleasure, Dora.#I'm Melilot, an intern from the#Merry GO! History Institute.",
+      "target": "很高兴认识你，朵拉。#我叫梅莉洛特，是#Merry GO!历史研究所的实习生。",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 Melilot暂译梅莉洛特；机构名Merry GO!暂保留，非作者署名。",
+      "id": "DLG024"
+    },
+    {
+      "kind": "text",
+      "source": "#I've been enjoying my time here.",
+      "target": "#我在这里过得很开心。",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG025"
+    },
+    {
+      "kind": "text",
+      "source": "#Well, see you around!",
+      "target": "#那么，回头见！",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG026"
+    },
+    {
+      "kind": "text",
+      "source": "The land where I come from, the Kingdom#of Karst, has a history of royal family#members fleeing to these lands.",
+      "target": "我的故乡是卡斯特王国，#历史上曾有王室成员#逃到这片土地来。",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG027"
+    },
+    {
+      "kind": "text",
+      "source": "#JUST a couple of years ago,#our princess was around here and...",
+      "target": "#就在几年前，#我们的公主还在这附近...",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG028"
+    },
+    {
+      "kind": "text",
+      "source": "Oh, am I making no sense to you...?#I'm so sorry!#I'll leave you be.",
+      "target": "啊，你听不懂我在说什么...？#真对不起！#我不打扰你了。",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG029"
+    },
+    {
+      "kind": "text",
+      "source": "#I'm sorry, I just can't hold it#any longer!",
+      "target": "#对不起，我实在#憋不住了！",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG030"
+    },
+    {
+      "kind": "text",
+      "source": "I'm beaming with excitement here!!#It's so thrilling for me, a simple#girl from a different country#to come this far from home and",
+      "target": "我现在兴奋得不得了！！#我只是个来自异国的#普通姑娘，能远离家乡，#来到这么远的地方，还能",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG031"
+    },
+    {
+      "kind": "text",
+      "source": "meet someone with different social#values from me!#Meeting you has been wonderful!",
+      "target": "结识像你这样，社会观念#与我不同的人，真让人激动！#认识你实在太好了！",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG032"
+    },
+    {
+      "kind": "text",
+      "source": "#I hope we meet again sometime!!",
+      "target": "#希望以后还能再见！！",
+      "script_names": [
+        "txt_meli1"
+      ],
+      "script_indices": [
+        158
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG033"
+    },
+    {
+      "kind": "text",
+      "source": "When I was a living, graceful and absolutely gracious girl...",
+      "target": "我生前可是个优雅温柔的姑娘...",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG034"
+    },
+    {
+      "kind": "text",
+      "source": "Well, I used to read a lot.#My parents FORCED me into the shrine maiden job!#Seriously!",
+      "target": "嗯，我以前很爱看书。#是父母硬逼我当巫女的！#真的！",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG035"
+    },
+    {
+      "kind": "text",
+      "source": "Back in Meikan we have this book place#where I would spend hours reading romantic novels about grasshoppers.",
+      "target": "梅坎老家有个看书的地方，#我常在那里看几小时蚱蜢言情小说。",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 Meikan暂译梅坎；不增分隔符，较长行待实机校验。",
+      "id": "DLG036"
+    },
+    {
+      "kind": "text",
+      "source": "Oi!",
+      "target": "喂！",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG037"
+    },
+    {
+      "kind": "text",
+      "source": "#Y-you can see me|.|.|.!||",
+      "target": "#你-你看得见我|.|.|.!||",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 保留管线分组、控制段空格及结巴/停顿效果。",
+      "id": "DLG038"
+    },
+    {
+      "kind": "text",
+      "source": "Whew, I'm glad.#Some time ago a pair came by and they#didn't even listen to my screams.",
+      "target": "呼，太好了。#前阵子有两个人经过，#我怎么喊，她们都不理。",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG039"
+    },
+    {
+      "kind": "text",
+      "source": "I am...#Erm, I was once a living girl called Methy.",
+      "target": "我是...#呃，我生前是个叫梅茜的姑娘。",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG040"
+    },
+    {
+      "kind": "text",
+      "source": "I was given the highly dangerous and slightly#amusing mission to purge demons from#this secluded shrine.",
+      "target": "我接下了一个危险至极，#又有点有趣的任务：#清除这座偏僻神社的恶魔。",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG041"
+    },
+    {
+      "kind": "text",
+      "source": "But...#I failed!",
+      "target": "可是...#我失败了！",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG042"
+    },
+    {
+      "kind": "text",
+      "source": "Erm.#Will you listen to what this ghostly blob has to say?",
+      "target": "呃。#愿意听我这团幽灵说几句吗？",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG043"
+    },
+    {
+      "kind": "text",
+      "source": "To put it short, I was too scared to#go further in this place...",
+      "target": "简单说，我实在太害怕，#不敢再往里面走了...",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG044"
+    },
+    {
+      "kind": "text",
+      "source": "And I didn't last long, I guess!",
+      "target": "结果我也没撑多久就是了！",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG045"
+    },
+    {
+      "kind": "text",
+      "source": "I managed to find out demons from Hell#are the ones causing trouble at nearby#villages, though.",
+      "target": "不过我查明了，#在附近村庄作乱的，#就是来自冥界的恶魔。",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG046"
+    },
+    {
+      "kind": "text",
+      "source": "You look like a shrine maiden, so...#Good luck at doing your job!#Please don't end up as I did!!",
+      "target": "看样子你也是巫女，那就...#祝你任务顺利！#可千万别落得我这下场！！",
+      "script_names": [
+        "txt_spirit"
+      ],
+      "script_indices": [
+        164
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG047"
+    },
+    {
+      "kind": "text",
+      "source": "#You have died.",
+      "target": "#你死了。",
+      "script_names": [
+        "txt_retry"
+      ],
+      "script_indices": [
+        165
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG048"
+    },
+    {
+      "kind": "question",
+      "source": "Retry?",
+      "target": "重试吗？",
+      "script_names": [
+        "txt_retry"
+      ],
+      "script_indices": [
+        165
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG049"
+    },
+    {
+      "kind": "text",
+      "source": "Guh, you people from KoHo are ever so annoying...!",
+      "target": "呃，你们科霍人真烦...！",
+      "script_names": [
+        "txt_prim2"
+      ],
+      "script_indices": [
+        171
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG050"
+    },
+    {
+      "kind": "text",
+      "source": "I can't wait to go back home.#I have a bad feeling about pretty much everything#in this place!!",
+      "target": "真想马上回家。#这地方的一切#都让我有不好的预感！！",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG051"
+    },
+    {
+      "kind": "text",
+      "source": "Aww, isn't that cute?#You are feeling homesick!",
+      "target": "哎呀，真可爱呀！#原来你想家了！",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG052"
+    },
+    {
+      "kind": "text",
+      "source": "Oh, sorry.#My heart just melts for your cute little sister.#It won't happen again!",
+      "target": "啊，对不起。#你妹妹太可爱，我心都化了。#下次不会了！",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG053"
+    },
+    {
+      "kind": "text",
+      "source": "Oh! Big sis!!",
+      "target": "啊！姐姐！！",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG054"
+    },
+    {
+      "kind": "text",
+      "source": "Hey there, Momo.#You look like somebody's nightmare.",
+      "target": "嗨，莫莫。#你这模样简直能吓出噩梦。",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG055"
+    },
+    {
+      "kind": "text",
+      "source": "Yeah, we are taking quite long to find#the cause of all this.",
+      "target": "是啊，要查清这一切的起因，#实在花了太久。",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG056"
+    },
+    {
+      "kind": "text",
+      "source": "Many apologies!! I'm new at this stuff and...#Didn't want to make you worry, big sis!",
+      "target": "对不起！！我还不熟悉这些...#我不想让姐姐担心的！",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG057"
+    },
+    {
+      "kind": "text",
+      "source": "Enough of that. More people are better, I guess...#So, Momo, what have you found out so far?",
+      "target": "行了，人多总好些吧...#那么，莫莫，你查到什么了？",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG058"
+    },
+    {
+      "kind": "text",
+      "source": "Hey!||||#Stop being a meanie, Dora.",
+      "target": "喂！||||#朵拉，别这么刻薄嘛。",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG059"
+    },
+    {
+      "kind": "text",
+      "source": "I'm bored...#The local residents don't really seem to know or care#about what's happening around the rest of the world.",
+      "target": "好无聊...#这里的居民似乎既不知道，#也不关心外界发生的事。",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG060"
+    },
+    {
+      "kind": "text",
+      "source": "We are left without a single lead...#Why do these annoying things happen so frequently?",
+      "target": "一点线索都没有...#怎么老遇上这种烦心事？",
+      "script_names": [
+        "txt_dora1"
+      ],
+      "script_indices": [
+        172
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG061"
+    },
+    {
+      "kind": "text",
+      "source": "I...eat...worms... everyday",
+      "target": "我...每天...都吃...虫子",
+      "script_names": [
+        "txt_lady1"
+      ],
+      "script_indices": [
+        173
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG062"
+    },
+    {
+      "kind": "text",
+      "source": "Picture yourself in a boat on a river...",
+      "target": "想象自己坐在河上的小船里...",
+      "script_names": [
+        "txt_lady2"
+      ],
+      "script_indices": [
+        174
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG063"
+    },
+    {
+      "kind": "text",
+      "source": "Kikikikiki.#I don't know what I'm saying.",
+      "target": "嘻嘻嘻嘻嘻。#我也不知道自己在说什么。",
+      "script_names": [
+        "txt_lady2"
+      ],
+      "script_indices": [
+        174
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG064"
+    },
+    {
+      "kind": "text",
+      "source": "This place was once called Octopus's Garden.",
+      "target": "这里曾叫作章鱼花园。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG065"
+    },
+    {
+      "kind": "text",
+      "source": "After Centipede Queen Cin seized it as her lair,#things completely changed.#But that too was many centuries ago...",
+      "target": "蜈蚣女王辛占此为巢后，#一切就彻底变了。#不过那也是几百年前的事了...",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 Cin暂译辛，Centipede Queen译作蜈蚣女王。",
+      "id": "DLG066"
+    },
+    {
+      "kind": "text",
+      "source": "There is a specific way to enter Hell, if you ever consider#that a possibility.",
+      "target": "进入冥界有个特定的方法，#如果你真想去的话。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG067"
+    },
+    {
+      "kind": "text",
+      "source": "#You're probably no grave robber, though.",
+      "target": "#不过你应该不是盗墓贼吧。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG068"
+    },
+    {
+      "kind": "text",
+      "source": "In any case,#I wish you luck in freeing your people from imminent#grief, shrine maiden.",
+      "target": "无论如何，#愿你能让族人免遭将至的苦难，#巫女。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG069"
+    },
+    {
+      "kind": "text",
+      "source": "Hello, shrine maiden.#Is there anything I can help you with?",
+      "target": "你好，巫女。#有什么需要我帮忙的吗？",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG070"
+    },
+    {
+      "kind": "text",
+      "source": "Your village has been going through hard times?#How unusual.",
+      "target": "你的村子正遭受苦难？#真是少见。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG071"
+    },
+    {
+      "kind": "text",
+      "source": "Although I often hear the stories about that land,#it's been many centuries since I saw a girl in white#robes like yours.",
+      "target": "虽常听说那片土地的故事，#但像你这样身着白袍的姑娘，#我已经几百年没见过了。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG072"
+    },
+    {
+      "kind": "text",
+      "source": "Unfortunately, I am an accursed being...#There is not much I can do for you.",
+      "target": "可惜，我是受诅咒之身...#能帮你的实在不多。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG073"
+    },
+    {
+      "kind": "text",
+      "source": "It is my duty to protect the Great Bell.#I cannot leave this area.",
+      "target": "守护大钟是我的职责。#我不能离开这里。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG074"
+    },
+    {
+      "kind": "text",
+      "source": "Here, take this. It might come in handy.",
+      "target": "拿着这个，也许用得上。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG075"
+    },
+    {
+      "kind": "text",
+      "source": "That object is called Fish Key.#It'll make you sink in water like a stone.",
+      "target": "这东西叫鱼之钥。#它会让你像石头般沉入水中。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG076"
+    },
+    {
+      "kind": "text",
+      "source": "Its magic properties allow you to breath underwater, too.",
+      "target": "它的魔力也能让你在水下呼吸。",
+      "script_names": [
+        "txt_tika"
+      ],
+      "script_indices": [
+        175
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG077"
+    },
+    {
+      "kind": "question",
+      "source": "Do you believe in ghosts?",
+      "target": "你相信有幽灵吗？",
+      "script_names": [
+        "txt_sith"
+      ],
+      "script_indices": [
+        176
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG078"
+    },
+    {
+      "kind": "text",
+      "source": "Greetings!#I have never seen you around here!",
+      "target": "你好！#以前没在这儿见过你呢！",
+      "script_names": [
+        "txt_osasu"
+      ],
+      "script_indices": [
+        177
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG079"
+    },
+    {
+      "kind": "text",
+      "source": "I'm the one in charge of the#local shop.",
+      "target": "我负责经营#这里的商店。",
+      "script_names": [
+        "txt_osasu"
+      ],
+      "script_indices": [
+        177
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG080"
+    },
+    {
+      "kind": "text",
+      "source": "Let's see if I have anything useful#for you!",
+      "target": "来看看我有没有#你用得上的东西！",
+      "script_names": [
+        "txt_osasu"
+      ],
+      "script_indices": [
+        177
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG081"
+    },
+    {
+      "kind": "text",
+      "source": "So there are believers.",
+      "target": "看来还是有人信的。",
+      "script_names": [
+        "txt_sithyes"
+      ],
+      "script_indices": [
+        178
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG082"
+    },
+    {
+      "kind": "text",
+      "source": "I see.",
+      "target": "这样啊。",
+      "script_names": [
+        "txt_sithno"
+      ],
+      "script_indices": [
+        179
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG083"
+    },
+    {
+      "kind": "text",
+      "source": "Oh my GOSH!#You are so pretty!",
+      "target": "天哪！#你真漂亮！",
+      "script_names": [
+        "txt_fairy"
+      ],
+      "script_indices": [
+        180
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG084"
+    },
+    {
+      "kind": "text",
+      "source": "You can surely help me, missy!",
+      "target": "小姐，你一定能帮我！",
+      "script_names": [
+        "txt_fairy"
+      ],
+      "script_indices": [
+        180
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG085"
+    },
+    {
+      "kind": "text",
+      "source": "Ah~!#Where are my manners?#I'm so sorry!",
+      "target": "啊~！#瞧我，真没礼貌！#对不起！",
+      "script_names": [
+        "txt_fairy"
+      ],
+      "script_indices": [
+        180
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG086"
+    },
+    {
+      "kind": "text",
+      "source": "I am the princess of fairies!||||||#...or something like that.",
+      "target": "我是妖精公主！||||||#...差不多就是这样吧。",
+      "script_names": [
+        "txt_fairy"
+      ],
+      "script_indices": [
+        180
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG087"
+    },
+    {
+      "kind": "text",
+      "source": "We are really in a PREDICAMENT recently!!#We have been scattered around by a some noisy girl and...|||||#Oh well.",
+      "target": "我们最近真是倒了大霉！！#有个吵闹的女孩把我们冲散了...|||||#唉，算了。",
+      "script_names": [
+        "txt_fairy"
+      ],
+      "script_indices": [
+        180
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG088"
+    },
+    {
+      "kind": "text",
+      "source": "I'm still a shrimp blob,#so I can't do much!",
+      "target": "我还只是个小虾团子，#做不了多少事！",
+      "script_names": [
+        "txt_fairy"
+      ],
+      "script_indices": [
+        180
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 shrimp blob暂按小虾状形体处理，待核对立绘。",
+      "id": "DLG089"
+    },
+    {
+      "kind": "text",
+      "source": "If you can help me reunite my friends,#I'll make sure something good happens!#Please!",
+      "target": "若能帮我找回朋友们，#我一定会好好报答你！#拜托了！",
+      "script_names": [
+        "txt_fairy"
+      ],
+      "script_indices": [
+        180
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG090"
+    },
+    {
+      "kind": "question",
+      "source": "...Will you do it?",
+      "target": "...你愿意帮忙吗？",
+      "script_names": [
+        "txt_fairy"
+      ],
+      "script_indices": [
+        180
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG091"
+    },
+    {
+      "kind": "text",
+      "source": "Wonderful!",
+      "target": "太好了！",
+      "script_names": [
+        "txt_fairy2"
+      ],
+      "script_indices": [
+        181
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG092"
+    },
+    {
+      "kind": "text",
+      "source": "Aw...",
+      "target": "唉...",
+      "script_names": [
+        "txt_fairy3"
+      ],
+      "script_indices": [
+        182
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG093"
+    },
+    {
+      "kind": "text",
+      "source": "#If you change your mind, please come back.",
+      "target": "#若改变主意，请再来找我。",
+      "script_names": [
+        "txt_fairy3"
+      ],
+      "script_indices": [
+        182
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG094"
+    },
+    {
+      "kind": "text",
+      "source": "Oh, you are back!#Perhaps you've changed your mind?",
+      "target": "啊，你回来了！#难道你改变主意了？",
+      "script_names": [
+        "txt_fairy5"
+      ],
+      "script_indices": [
+        183
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG095"
+    },
+    {
+      "kind": "question",
+      "source": "So! Will you help me find my fairy friends?",
+      "target": "那么，愿意帮我找妖精朋友吗？",
+      "script_names": [
+        "txt_fairy5"
+      ],
+      "script_indices": [
+        183
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG096"
+    },
+    {
+      "kind": "text",
+      "source": "Good luck!",
+      "target": "祝你好运！",
+      "script_names": [
+        "txt_fairy4"
+      ],
+      "script_indices": [
+        184
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG097"
+    },
+    {
+      "kind": "text",
+      "source": "THANKYU!",
+      "target": "谢谢你啦！",
+      "script_names": [
+        "txt_fairy6"
+      ],
+      "script_indices": [
+        185
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG098"
+    },
+    {
+      "kind": "text",
+      "source": "You have found a Love Letter!",
+      "target": "你找到了一封情书！",
+      "script_names": [
+        "txt_luv"
+      ],
+      "script_indices": [
+        187
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG099"
+    },
+    {
+      "kind": "text",
+      "source": "Thoughts of harmony and peace streamed through your head as#you absorbed the letter's contents.#Health increased!",
+      "target": "读着信中的文字，#和谐与安宁涌上心头。#生命上限提升了！",
+      "script_names": [
+        "txt_luv"
+      ],
+      "script_indices": [
+        187
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 Health increased暂按生命上限提升处理，待核对效果。",
+      "id": "DLG100"
+    },
+    {
+      "kind": "text",
+      "source": "It won't open.",
+      "target": "打不开。",
+      "script_names": [
+        "txt_black"
+      ],
+      "script_indices": [
+        188
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG101"
+    },
+    {
+      "kind": "text",
+      "source": "...the chest is empty.",
+      "target": "...箱子里空空如也。",
+      "script_names": [
+        "txt_empty"
+      ],
+      "script_indices": [
+        189
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG102"
+    },
+    {
+      "kind": "text",
+      "source": "You have found a bigger Seal Pouch!",
+      "target": "你找到了更大的符纸袋！",
+      "script_names": [
+        "txt_pouch"
+      ],
+      "script_indices": [
+        190
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG103"
+    },
+    {
+      "kind": "text",
+      "source": "You can carry 20 more paper seals now!",
+      "target": "现在能多携带20张符纸了！",
+      "script_names": [
+        "txt_pouch"
+      ],
+      "script_indices": [
+        190
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG104"
+    },
+    {
+      "kind": "text",
+      "source": "You have found the Azalea flower!",
+      "target": "你找到了杜鹃花！",
+      "script_names": [
+        "txt_dj"
+      ],
+      "script_indices": [
+        191
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG105"
+    },
+    {
+      "kind": "text",
+      "source": "Its fragance brings you a soothing feeling.##You've been granted the power to jump again midair!",
+      "target": "它的芳香让你感到心神安宁。##你获得了在空中再次跳跃的力量！",
+      "script_names": [
+        "txt_dj"
+      ],
+      "script_indices": [
+        191
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG106"
+    },
+    {
+      "kind": "text",
+      "source": "Death...||||||#Death...",
+      "target": "死亡...||||||#死亡...",
+      "script_names": [
+        "txt_orange"
+      ],
+      "script_indices": [
+        195
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG107"
+    },
+    {
+      "kind": "text",
+      "source": "You have found the Shell Crystal!",
+      "target": "你找到了贝壳水晶！",
+      "script_names": [
+        "txt_shell"
+      ],
+      "script_indices": [
+        196
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG108"
+    },
+    {
+      "kind": "text",
+      "source": "It emits a fuzzy feeling as you touch it.",
+      "target": "触碰时，传来一阵朦胧的感觉。",
+      "script_names": [
+        "txt_shell"
+      ],
+      "script_indices": [
+        196
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG109"
+    },
+    {
+      "kind": "text",
+      "source": "This crystal is a key item needed to open the portal to Hell.",
+      "target": "这颗水晶是开启冥界之门的钥匙。",
+      "script_names": [
+        "txt_shell"
+      ],
+      "script_indices": [
+        196
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG110"
+    },
+    {
+      "kind": "text",
+      "source": "Really.",
+      "target": "真的。",
+      "script_names": [
+        "txt_tests"
+      ],
+      "script_indices": [
+        222
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG111"
+    },
+    {
+      "kind": "text",
+      "source": "You have died.",
+      "target": "你死了。",
+      "script_names": [
+        "txt_tests"
+      ],
+      "script_indices": [
+        222
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG112"
+    },
+    {
+      "kind": "question",
+      "source": "Yes?",
+      "target": "是吗？",
+      "script_names": [
+        "txt_tests"
+      ],
+      "script_indices": [
+        222
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG113"
+    },
+    {
+      "kind": "text",
+      "source": "#Boo hoo hoo...#Who are you? Explain yourself!",
+      "target": "#呜呜呜...#你是谁？报上名来！",
+      "script_names": [
+        "txt_kath"
+      ],
+      "script_indices": [
+        225
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG114"
+    },
+    {
+      "kind": "text",
+      "source": "#Nope. That won't do.#Who are you?",
+      "target": "#不行，这可不算。#你到底是谁？",
+      "script_names": [
+        "txt_kath"
+      ],
+      "script_indices": [
+        225
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG115"
+    },
+    {
+      "kind": "text",
+      "source": "#Sorry, come back.#I have something to say.",
+      "target": "#抱歉，回来一下。#我有话要说。",
+      "script_names": [
+        "txt_kath"
+      ],
+      "script_indices": [
+        225
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG116"
+    },
+    {
+      "kind": "text",
+      "source": "#I just wanted to say your hair ornaments#look ridiculous.",
+      "target": "#我只是想说，你的发饰#看起来很可笑。",
+      "script_names": [
+        "txt_kath"
+      ],
+      "script_indices": [
+        225
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG117"
+    },
+    {
+      "kind": "text",
+      "source": "...?",
+      "target": "...?",
+      "script_names": [
+        "txt_deadprim"
+      ],
+      "script_indices": [
+        226
+      ],
+      "notes": "纯标点/停顿原样保留，非漏译。简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG118"
+    },
+    {
+      "kind": "text",
+      "source": "#This door is locked.",
+      "target": "#门锁着。",
+      "script_names": [
+        "txt_closeddoor"
+      ],
+      "script_indices": [
+        227
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG119"
+    },
+    {
+      "kind": "text",
+      "source": "Used Fish Key.",
+      "target": "使用了鱼之钥。",
+      "script_names": [
+        "txt_opendoor_fish"
+      ],
+      "script_indices": [
+        228
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG120"
+    },
+    {
+      "kind": "question",
+      "source": "Descend to the next area?",
+      "target": "下到下一个区域吗？",
+      "script_names": [
+        "txt_opendoor_fish",
+        "txt_opendoor_grave",
+        "txt_opendoor_garden",
+        "txt_opendoor_dim",
+        "txt_opendoor_extra",
+        "txt_opendoor_hell"
+      ],
+      "script_indices": [
+        228,
+        236,
+        242,
+        245,
+        431,
+        434
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG121"
+    },
+    {
+      "kind": "text",
+      "source": "Hello...#You look pathetically dull.",
+      "target": "你好...#你看起来呆得可怜。",
+      "script_names": [
+        "txt_bakshop"
+      ],
+      "script_indices": [
+        235
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG122"
+    },
+    {
+      "kind": "text",
+      "source": "Perhaps you do not even have enough to#buy the junk I offer.",
+      "target": "恐怕你连买我这些破烂的#钱都不够吧。",
+      "script_names": [
+        "txt_bakshop"
+      ],
+      "script_indices": [
+        235
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG123"
+    },
+    {
+      "kind": "text",
+      "source": "This door is not locked...",
+      "target": "这扇门没锁...",
+      "script_names": [
+        "txt_opendoor_grave",
+        "txt_opendoor_garden",
+        "txt_opendoor_hell"
+      ],
+      "script_indices": [
+        236,
+        242,
+        434
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG124"
+    },
+    {
+      "kind": "text",
+      "source": "This door is not locked...#It leads back to the title screen.",
+      "target": "这扇门没锁...#进去会返回标题画面。",
+      "script_names": [
+        "txt_opendoor_demo"
+      ],
+      "script_indices": [
+        240
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG125"
+    },
+    {
+      "kind": "question",
+      "source": "Proceed?",
+      "target": "继续吗？",
+      "script_names": [
+        "txt_opendoor_demo"
+      ],
+      "script_indices": [
+        240
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG126"
+    },
+    {
+      "kind": "text",
+      "source": "#It's a chest.#Hit it?",
+      "target": "#是个宝箱。#要敲一下吗？",
+      "script_names": [
+        "txt_chest"
+      ],
+      "script_indices": [
+        249
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG127"
+    },
+    {
+      "kind": "text",
+      "source": "A strange crest is engraved here.#It's sealed by some kind of power.",
+      "target": "这里刻着奇怪的纹章。#某种力量将它封住了。",
+      "script_names": [
+        "txt_blackchest"
+      ],
+      "script_indices": [
+        250
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG128"
+    },
+    {
+      "kind": "text",
+      "source": "#You offer a prayer to the gods...",
+      "target": "#你向诸神献上祈祷...",
+      "script_names": [
+        "txt_bell"
+      ],
+      "script_indices": [
+        257
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG129"
+    },
+    {
+      "kind": "text",
+      "source": "#Your progress has been saved.",
+      "target": "#进度已保存。",
+      "script_names": [
+        "txt_saved"
+      ],
+      "script_indices": [
+        260
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG130"
+    },
+    {
+      "kind": "text",
+      "source": "Oh!#I... I can't believe it!#You are the girl from before!",
+      "target": "啊！#我...我真不敢相信！#你就是之前那位姑娘！",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG131"
+    },
+    {
+      "kind": "text",
+      "source": "#Momo, right?",
+      "target": "#你叫莫莫，对吧？",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG132"
+    },
+    {
+      "kind": "text",
+      "source": "#Dora, if I recall correctly?",
+      "target": "#没记错的话，你叫朵拉？",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG133"
+    },
+    {
+      "kind": "text",
+      "source": "I am $SO glad$ we were able to meet again!#I'm guessing you are on some kind#of pilgrimage?",
+      "target": "能再见到你，我$太高兴$了！#我猜你正在进行#某种巡礼？",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG134"
+    },
+    {
+      "kind": "text",
+      "source": "According to what I've read, Kohonese#priestesses go on pilgrimages#to perform their sacred duties.",
+      "target": "据我读过的书，科霍的巫女#会踏上巡礼之旅，#履行她们的神圣职责。",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG135"
+    },
+    {
+      "kind": "text",
+      "source": "#I have always thought of exorcists as#scary people, but you are one pretty girl!",
+      "target": "#我一直以为驱魔人都很吓人，#可你却是个漂亮姑娘！",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG136"
+    },
+    {
+      "kind": "text",
+      "source": "#Oh my! I really shouldn't detract you from#your job!",
+      "target": "#哎呀！我真不该#耽误你办正事！",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG137"
+    },
+    {
+      "kind": "text",
+      "source": "#Okei, see ya!||||||||",
+      "target": "#好啦，回头见！||||||||",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG138"
+    },
+    {
+      "kind": "text",
+      "source": "Sometimes you gotta take big risks in life.#It's better to try and regret#than regret never trying at all.",
+      "target": "人生有时就得冒点大险。#宁愿试过后悔，#也别后悔从没试过。",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG139"
+    },
+    {
+      "kind": "text",
+      "source": "#With that I mind, I decided to come here#and work on some of my studies!",
+      "target": "#抱着这个念头，我决定#来这里做些研究！",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG140"
+    },
+    {
+      "kind": "text",
+      "source": "Mm-hm! It's been fun so far, aside from#having to deal with a bunch#of one-eyed freaks!",
+      "target": "嗯哼！到现在都挺有趣，#除了还得应付一群#独眼怪胎！",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG141"
+    },
+    {
+      "kind": "text",
+      "source": "#I like whales a lot, particularly#blue whales!",
+      "target": "#我特别喜欢鲸鱼，#尤其是蓝鲸！",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG142"
+    },
+    {
+      "kind": "text",
+      "source": "#They're $SO$ massive, it's absolutely#incredible to think about them.",
+      "target": "#它们$实在$太庞大了，#光是想想就不可思议。",
+      "script_names": [
+        "txt_meli2"
+      ],
+      "script_indices": [
+        273
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG143"
+    },
+    {
+      "kind": "text",
+      "source": "#Appearance is not essence...#Do not be fooled!",
+      "target": "#外表并非本质...#别被迷惑了！",
+      "script_names": [
+        "txt_canadia"
+      ],
+      "script_indices": [
+        280
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG144"
+    },
+    {
+      "kind": "text",
+      "source": "#I'm trying to save my siblings!",
+      "target": "#我正设法救我的兄弟姐妹！",
+      "script_names": [
+        "txt_canadia"
+      ],
+      "script_indices": [
+        280
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 原文未明长幼，不擅自确定。",
+      "id": "DLG145"
+    },
+    {
+      "kind": "text",
+      "source": "#They were taken away from us, and sent#to a cursed place.",
+      "target": "#他们被从我们身边掳走，#送去了受诅咒的地方。",
+      "script_names": [
+        "txt_canadia"
+      ],
+      "script_indices": [
+        280
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG146"
+    },
+    {
+      "kind": "text",
+      "source": "#I have faith in myself.#I know I'll be able to get them back home!",
+      "target": "#我相信自己。#我一定能带他们回家！",
+      "script_names": [
+        "txt_canadia"
+      ],
+      "script_indices": [
+        280
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG147"
+    },
+    {
+      "kind": "text",
+      "source": "Hi, miss!#I am Mariel, friend of all living beings.",
+      "target": "你好，小姐！#我叫玛丽尔，是众生的朋友。",
+      "script_names": [
+        "txt_canadia"
+      ],
+      "script_indices": [
+        280
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG148"
+    },
+    {
+      "kind": "text",
+      "source": "You look like a nice person!#I guess we could be friends!",
+      "target": "你看起来是个好人！#我们应该能成为朋友！",
+      "script_names": [
+        "txt_canadia"
+      ],
+      "script_indices": [
+        280
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG149"
+    },
+    {
+      "kind": "text",
+      "source": "#What? Your village is being attacked#by spirits from Hell?",
+      "target": "#什么？你的村子正遭到#来自冥界的幽灵袭击？",
+      "script_names": [
+        "txt_canadia"
+      ],
+      "script_indices": [
+        280
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG150"
+    },
+    {
+      "kind": "text",
+      "source": "#That sounds like a tough situation...#I hope you guys manage to deal with that!",
+      "target": "#听起来真棘手...#希望你们能顺利解决！",
+      "script_names": [
+        "txt_canadia"
+      ],
+      "script_indices": [
+        280
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG151"
+    },
+    {
+      "kind": "text",
+      "source": "#Oh!!#That badge of yours looks $really cool!$",
+      "target": "#噢！！#你那枚徽章$真酷！$",
+      "script_names": [
+        "txt_meli3"
+      ],
+      "script_indices": [
+        281
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG152"
+    },
+    {
+      "kind": "text",
+      "source": "#Maybe you could trade it for something?#I really $CAN'T$ go home empty-handed!",
+      "target": "#能拿什么跟你换吗？#我$绝不能$空手回家！",
+      "script_names": [
+        "txt_meli3"
+      ],
+      "script_indices": [
+        281
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG153"
+    },
+    {
+      "kind": "text",
+      "source": "#All I have is some seeds from my town...#They taste nothing like this land's!",
+      "target": "#我只有些家乡带来的种子...#味道跟这里的完全不同！",
+      "script_names": [
+        "txt_meli3"
+      ],
+      "script_indices": [
+        281
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG154"
+    },
+    {
+      "kind": "question",
+      "source": "How about it?",
+      "target": "怎么样？",
+      "script_names": [
+        "txt_meli3",
+        "txt_ngplus"
+      ],
+      "script_indices": [
+        281,
+        450
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG155"
+    },
+    {
+      "kind": "text",
+      "source": "#I hope you are doing okay.#Me? I'm still working on my studies.",
+      "target": "#希望你一切顺利。#我？还在忙着做研究呢。",
+      "script_names": [
+        "txt_meli3"
+      ],
+      "script_indices": [
+        281
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG156"
+    },
+    {
+      "kind": "text",
+      "source": "#Haven't found anything of importance#yet, though...",
+      "target": "#不过暂时还没发现#什么重要的东西...",
+      "script_names": [
+        "txt_meli3"
+      ],
+      "script_indices": [
+        281
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG157"
+    },
+    {
+      "kind": "text",
+      "source": "#Oh, hey!#We meet yet again!",
+      "target": "#啊，嗨！#我们又见面了！",
+      "script_names": [
+        "txt_meli3"
+      ],
+      "script_indices": [
+        281
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG158"
+    },
+    {
+      "kind": "text",
+      "source": "#Funny how we keep running into#each other, huh?",
+      "target": "#我们总是碰到一起，#还真巧呢，对吧？",
+      "script_names": [
+        "txt_meli3"
+      ],
+      "script_indices": [
+        281
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG159"
+    },
+    {
+      "kind": "text",
+      "source": "#Thanks so much for everything!#I'll never forget about you.",
+      "target": "#真的很感谢你做的一切！#我永远不会忘记你。",
+      "script_names": [
+        "txt_meli3"
+      ],
+      "script_indices": [
+        281
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG160"
+    },
+    {
+      "kind": "text",
+      "source": "#That is a gift from the inhabitants of#the garden.",
+      "target": "#那是花园居民#送给你的礼物。",
+      "script_names": [
+        "txt_poetelia",
+        "txt_poetelia2"
+      ],
+      "script_indices": [
+        282,
+        366
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG161"
+    },
+    {
+      "kind": "text",
+      "source": "#Please, don't trouble us any longer.",
+      "target": "#请别再给我们添麻烦了。",
+      "script_names": [
+        "txt_poetelia",
+        "txt_poetelia2"
+      ],
+      "script_indices": [
+        282,
+        366
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG162"
+    },
+    {
+      "kind": "text",
+      "source": "#$Ugh...$#Your skills impress me.",
+      "target": "#$呃...$#你的身手令我佩服。",
+      "script_names": [
+        "txt_poetelia"
+      ],
+      "script_indices": [
+        282
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG163"
+    },
+    {
+      "kind": "text",
+      "source": "Although I have no say in your business,#as the protector of the garden,#I ask you to tread in peace.",
+      "target": "虽无权干涉你的事，#但身为花园守护者，#我请你不要在此挑起争端。",
+      "script_names": [
+        "txt_poetelia"
+      ],
+      "script_indices": [
+        282
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG164"
+    },
+    {
+      "kind": "text",
+      "source": "#Please, take this.",
+      "target": "#请收下这个。",
+      "script_names": [
+        "txt_poetelia"
+      ],
+      "script_indices": [
+        282
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG165"
+    },
+    {
+      "kind": "text",
+      "source": "Aw...#If you change your mind, please#come to me!",
+      "target": "唉...#如果你改变主意，#请来找我！",
+      "script_names": [
+        "txt_meli_no"
+      ],
+      "script_indices": [
+        339
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG166"
+    },
+    {
+      "kind": "text",
+      "source": "#Alright!#Here it is.",
+      "target": "#好耶！#给你。",
+      "script_names": [
+        "txt_meli_yes"
+      ],
+      "script_indices": [
+        340
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG167"
+    },
+    {
+      "kind": "text",
+      "source": "That is a special seed from my country!#Maybe you could plant it somewhere#in this garden?",
+      "target": "那是我国特有的种子！#也许你能把它种在#这座花园的某处？",
+      "script_names": [
+        "txt_meli4"
+      ],
+      "script_indices": [
+        341
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG168"
+    },
+    {
+      "kind": "text",
+      "source": "Anyway!#Thanks so much for everything!#I'll never forget about you!",
+      "target": "总之！#真的很感谢你做的一切！#我永远不会忘记你！",
+      "script_names": [
+        "txt_meli4"
+      ],
+      "script_indices": [
+        341
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG169"
+    },
+    {
+      "kind": "text",
+      "source": "#I will cherish this moment forever!",
+      "target": "#我会永远珍惜这一刻！",
+      "script_names": [
+        "txt_meli4"
+      ],
+      "script_indices": [
+        341
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG170"
+    },
+    {
+      "kind": "text",
+      "source": "#Looks like something can be planted here...",
+      "target": "#这里似乎能种点什么...",
+      "script_names": [
+        "txt_plant"
+      ],
+      "script_indices": [
+        367
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG171"
+    },
+    {
+      "kind": "question",
+      "source": "Plant Karstian Seed?",
+      "target": "种下卡斯特种子吗？",
+      "script_names": [
+        "txt_plant"
+      ],
+      "script_indices": [
+        367
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG172"
+    },
+    {
+      "kind": "text",
+      "source": "#Planted Karstian Seed.",
+      "target": "#种下了卡斯特种子。",
+      "script_names": [
+        "txt_plant_yes"
+      ],
+      "script_indices": [
+        368
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG173"
+    },
+    {
+      "kind": "text",
+      "source": "#Gasp!",
+      "target": "#呀！",
+      "script_names": [
+        "txt_voicetest"
+      ],
+      "script_indices": [
+        373
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG174"
+    },
+    {
+      "kind": "text",
+      "source": "#aaaaaaaaaaaaaaaaaaaaaaa",
+      "target": "#啊啊啊啊啊啊啊啊啊啊啊啊",
+      "script_names": [
+        "txt_voicetest"
+      ],
+      "script_indices": [
+        373
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。 连续a按拖长啊声草译，重复字数非控制符。",
+      "id": "DLG175"
+    },
+    {
+      "kind": "text",
+      "source": "aaaaaaaaaa!#aaaaaaaaaaaaaaa",
+      "target": "啊啊啊啊啊啊啊啊啊啊！#啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "script_names": [
+        "txt_voicetest"
+      ],
+      "script_indices": [
+        373
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG176"
+    },
+    {
+      "kind": "text",
+      "source": "Gasp!",
+      "target": "呀！",
+      "script_names": [
+        "txt_voicetest"
+      ],
+      "script_indices": [
+        373
+      ],
+      "notes": "测试/调试用途（可能与正式对白共用）；简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG177"
+    },
+    {
+      "kind": "text",
+      "source": "fffffffffffffffffffffffffffffffffffffffff",
+      "target": "fffffffffffffffffffffffffffffffffffffffff",
+      "script_names": [
+        "txt_voicetest"
+      ],
+      "script_indices": [
+        373
+      ],
+      "notes": "测试/调试；连续字母f为非语义占位，原样保留，不臆造对白；非漏译。",
+      "id": "DLG178"
+    },
+    {
+      "kind": "text",
+      "source": "#You're the chatty type, huh?",
+      "target": "#你还挺健谈的嘛？",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG179"
+    },
+    {
+      "kind": "text",
+      "source": "#It is only with the heart that one can#see rightly.",
+      "target": "#只有用心，#才能看得真切。",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG180"
+    },
+    {
+      "kind": "text",
+      "source": "#What is essential is invisible to the eye.",
+      "target": "#真正重要的，眼睛是看不见的。",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG181"
+    },
+    {
+      "kind": "text",
+      "source": "#Take that into consideration!",
+      "target": "#好好想想这句话吧！",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG182"
+    },
+    {
+      "kind": "text",
+      "source": "I never expected to meet you here!#Perhaps I should warn you about#the ladybug princess.",
+      "target": "没想到会在这里遇见你！#也许我该提醒你#小心那位瓢虫公主。",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG183"
+    },
+    {
+      "kind": "text",
+      "source": "#She is a strong warrior who guards the#garden's bell.",
+      "target": "#她是位强大的战士，#守护着花园里的钟。",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG184"
+    },
+    {
+      "kind": "text",
+      "source": "#I heard she took over after the Centipede#Queen died...",
+      "target": "#听说蜈蚣女王死后，#她就接任了...",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG185"
+    },
+    {
+      "kind": "text",
+      "source": "#Well, who knows for sure?",
+      "target": "#不过，谁又能说得准呢？",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG186"
+    },
+    {
+      "kind": "text",
+      "source": "#In any case, you don't want to be in#her way.",
+      "target": "#总之，你最好#别挡她的路。",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG187"
+    },
+    {
+      "kind": "text",
+      "source": "#Please take good care of yourself...!",
+      "target": "#请一定保重...！",
+      "script_names": [
+        "txt_canadia2"
+      ],
+      "script_indices": [
+        375
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG188"
+    },
+    {
+      "kind": "text",
+      "source": "#There's a scary demon ahead...",
+      "target": "#前面有个可怕的恶魔...",
+      "script_names": [
+        "txt_canadia3"
+      ],
+      "script_indices": [
+        385
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG189"
+    },
+    {
+      "kind": "text",
+      "source": "Although my poor siblings are in danger,#I have to rest a bit longer before#I can face this challenge.",
+      "target": "虽然我的兄弟姐妹身处险境，#我还是得再休息一会儿，#才能面对这场挑战。",
+      "script_names": [
+        "txt_canadia3"
+      ],
+      "script_indices": [
+        385
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 原文未明长幼，不擅自确定。",
+      "id": "DLG190"
+    },
+    {
+      "kind": "text",
+      "source": "#You... defeated the demon?",
+      "target": "#你...打败了那个恶魔？",
+      "script_names": [
+        "txt_canadia3"
+      ],
+      "script_indices": [
+        385
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG191"
+    },
+    {
+      "kind": "text",
+      "source": "#In my village, we are told stories#about these one-eyed cursed beings.",
+      "target": "#在我的村子里，流传着#这些独眼受诅者的故事。",
+      "script_names": [
+        "txt_canadia3"
+      ],
+      "script_indices": [
+        385
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG192"
+    },
+    {
+      "kind": "text",
+      "source": "#They were turned into monsters for#angering the gods.",
+      "target": "#它们因触怒诸神，#被变成了怪物。",
+      "script_names": [
+        "txt_canadia3"
+      ],
+      "script_indices": [
+        385
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG193"
+    },
+    {
+      "kind": "text",
+      "source": "#I hope nothing bad happens to my#brother and sister...",
+      "target": "#但愿我的兄弟姐妹#不要出什么事...",
+      "script_names": [
+        "txt_canadia3"
+      ],
+      "script_indices": [
+        385
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 原文未明长幼，不擅自确定。",
+      "id": "DLG194"
+    },
+    {
+      "kind": "text",
+      "source": "#I must hurry!#Thanks for clearing the path!",
+      "target": "#我得赶快了！#谢谢你帮忙开路！",
+      "script_names": [
+        "txt_canadia3"
+      ],
+      "script_indices": [
+        385
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG195"
+    },
+    {
+      "kind": "text",
+      "source": "#...She doesn't seem to be breathing.",
+      "target": "#...她似乎已经没有呼吸了。",
+      "script_names": [
+        "txt_canadia4"
+      ],
+      "script_indices": [
+        419
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG196"
+    },
+    {
+      "kind": "text",
+      "source": "#Artemisia was my sister.#She was a kind and protective figure.",
+      "target": "#阿尔忒弥西亚是我的姐妹。#她善良，总是保护着大家。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 原文未明长幼，不擅自确定。",
+      "id": "DLG197"
+    },
+    {
+      "kind": "text",
+      "source": "#This grave was built to worship her#heroic duties for my people.",
+      "target": "#建这座墓，是为了纪念#她为族人立下的英勇功绩。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG198"
+    },
+    {
+      "kind": "text",
+      "source": "#That is a very old and forgotten#story, though.",
+      "target": "#不过，那已经是段#被遗忘的古老往事了。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG199"
+    },
+    {
+      "kind": "text",
+      "source": "Ah! The way you dress is very#reminiscent of the people from the#village of KoHo.",
+      "target": "啊！你的这身打扮#真让人想起#科霍村的人们。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG200"
+    },
+    {
+      "kind": "text",
+      "source": "#Did I get that right?#Hahaha.",
+      "target": "#我说对了吗？#哈哈哈。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG201"
+    },
+    {
+      "kind": "text",
+      "source": "#To be honest, it's been centuries#since I've seen one of you.",
+      "target": "#说实话，我已经几百年#没见过你们那里的人了。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG202"
+    },
+    {
+      "kind": "text",
+      "source": "#Back in the day, a girl dressed in white#just like you purified this land from evil...",
+      "target": "#当年，有个与你一样的白衣少女，#净化了这片土地上的邪恶...",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG203"
+    },
+    {
+      "kind": "text",
+      "source": "#I wonder what happened to her...?",
+      "target": "#不知她后来怎么样了...？",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG204"
+    },
+    {
+      "kind": "text",
+      "source": "#Paying your respects to the dead?#Haha.",
+      "target": "#来悼念死者的吗？#哈哈。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG205"
+    },
+    {
+      "kind": "text",
+      "source": "#It doesn't matter.#Rarely I see somebody visiting this grave.",
+      "target": "#无妨。#很少有人来这座墓前。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG206"
+    },
+    {
+      "kind": "text",
+      "source": "This is a location that connects the#world of the living and the world#of the dead.",
+      "target": "这里连接着#生者的世界#与死者的世界。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG207"
+    },
+    {
+      "kind": "text",
+      "source": "On the other side you might find horrible#things.#An evil even worse than death.",
+      "target": "另一边也许有可怕的#东西等着你。#那是比死亡更可怕的邪恶。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG208"
+    },
+    {
+      "kind": "text",
+      "source": "#I advise you to step back.",
+      "target": "#我劝你就此回头。",
+      "script_names": [
+        "txt_sarina"
+      ],
+      "script_indices": [
+        427
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG209"
+    },
+    {
+      "kind": "text",
+      "source": "You...#You must have been sent by the gods#to aid me in these times of peril.",
+      "target": "你...#你一定是诸神派来的，#要助我渡过眼前的危难。",
+      "script_names": [
+        "txt_kaho1"
+      ],
+      "script_indices": [
+        428
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG210"
+    },
+    {
+      "kind": "text",
+      "source": "#...I am Kaho, from the village#of KoHo.",
+      "target": "#...我叫卡霍，#来自科霍村。",
+      "script_names": [
+        "txt_kaho1"
+      ],
+      "script_indices": [
+        428
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 Kaho暂译卡霍，与KoHo科霍区分。",
+      "id": "DLG211"
+    },
+    {
+      "kind": "text",
+      "source": "#Regretably, my other three companions#have perished.",
+      "target": "#遗憾的是，我另外三位同伴#都已丧命。",
+      "script_names": [
+        "txt_kaho1"
+      ],
+      "script_indices": [
+        428
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG212"
+    },
+    {
+      "kind": "text",
+      "source": "Now my village is in great danger,#threatened by the foul creature#that lurks this place.",
+      "target": "如今我的村子危在旦夕，#潜伏在这里的邪恶生物#正威胁着大家。",
+      "script_names": [
+        "txt_kaho1",
+        "txt_kaho3"
+      ],
+      "script_indices": [
+        428,
+        433
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG213"
+    },
+    {
+      "kind": "text",
+      "source": "#I am merely a priestess,#helpless to face anything like this!",
+      "target": "#我不过是个巫女，#根本无力应付这种事！",
+      "script_names": [
+        "txt_kaho1",
+        "txt_kaho3"
+      ],
+      "script_indices": [
+        428,
+        433
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG214"
+    },
+    {
+      "kind": "text",
+      "source": "#Please, I need help to save my people!",
+      "target": "#求你帮我救救族人！",
+      "script_names": [
+        "txt_kaho1",
+        "txt_kaho3"
+      ],
+      "script_indices": [
+        428,
+        433
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG215"
+    },
+    {
+      "kind": "text",
+      "source": "#Thank you so much...",
+      "target": "#真的太感谢你了...",
+      "script_names": [
+        "txt_kaho2"
+      ],
+      "script_indices": [
+        429
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG216"
+    },
+    {
+      "kind": "text",
+      "source": "We are complete strangers to each#other, but you stood beside me and#fought for those in need.",
+      "target": "我们明明素不相识，#你却站在我身旁，#为身陷苦难的人们而战。",
+      "script_names": [
+        "txt_kaho2"
+      ],
+      "script_indices": [
+        429
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG217"
+    },
+    {
+      "kind": "text",
+      "source": "#That creature... We were wrong about it.",
+      "target": "#那个生物...我们都误解了它。",
+      "script_names": [
+        "txt_kaho2"
+      ],
+      "script_indices": [
+        429
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG218"
+    },
+    {
+      "kind": "text",
+      "source": "#I realize it now, all our prayers and#offerings only fueled its cursed power.",
+      "target": "#我现在才明白，祈祷与供奉#只是在助长它受诅咒的力量。",
+      "script_names": [
+        "txt_kaho2"
+      ],
+      "script_indices": [
+        429
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG219"
+    },
+    {
+      "kind": "text",
+      "source": "#I'm so confused...#Are our gods fake, after all?",
+      "target": "#我好迷茫...#难道我们的神终究是假的？",
+      "script_names": [
+        "txt_kaho2"
+      ],
+      "script_indices": [
+        429
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG220"
+    },
+    {
+      "kind": "text",
+      "source": "#These thoughts... Am I an herectic...?#No.. I can't be...!",
+      "target": "#这种念头...难道我是异端...？#不..我不可能是...！",
+      "script_names": [
+        "txt_kaho2"
+      ],
+      "script_indices": [
+        429
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG221"
+    },
+    {
+      "kind": "text",
+      "source": "You should go back home.##There's no happiness to be found in#these lands.",
+      "target": "你该回家了。##在这片土地上，#你找不到幸福。",
+      "script_names": [
+        "txt_kaho2",
+        "txt_kaho4"
+      ],
+      "script_indices": [
+        429,
+        457
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG222"
+    },
+    {
+      "kind": "text",
+      "source": "Here, take this.#As a gift for helping me seal that#monster.",
+      "target": "来，收下这个。#谢谢你帮我封印了#那个怪物。",
+      "script_names": [
+        "txt_kaho2"
+      ],
+      "script_indices": [
+        429
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG223"
+    },
+    {
+      "kind": "text",
+      "source": "#There's something odd about this door...",
+      "target": "#这扇门有点古怪...",
+      "script_names": [
+        "txt_opendoor_extra"
+      ],
+      "script_indices": [
+        431
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG224"
+    },
+    {
+      "kind": "text",
+      "source": "#You stupid girl...",
+      "target": "#你这傻姑娘...",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG225"
+    },
+    {
+      "kind": "text",
+      "source": "#I can't believe this...",
+      "target": "#真不敢相信...",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG226"
+    },
+    {
+      "kind": "text",
+      "source": "#$||||||||O-oh.#|||||$Hi??",
+      "target": "#$||||||||噢-噢.#|||||$嗨？？",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 保留管线分组、控制段空格及结巴/停顿效果。",
+      "id": "DLG227"
+    },
+    {
+      "kind": "text",
+      "source": "#It seems you beat the previous Death...",
+      "target": "#看来你打败了上一任死神...",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG228"
+    },
+    {
+      "kind": "text",
+      "source": "#Say, was she an evil person?",
+      "target": "#话说，她是个坏人吗？",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG229"
+    },
+    {
+      "kind": "text",
+      "source": "#...Okay, you don't have to say a word.#I can feel she's done a lot of mischief.",
+      "target": "#...好吧，你不用说了。#我能感觉到她干过不少坏事。",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG230"
+    },
+    {
+      "kind": "text",
+      "source": "#You did well in purifying her!",
+      "target": "#你净化了她，做得很好！",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG231"
+    },
+    {
+      "kind": "text",
+      "source": "Do not worry, from now on I'm going to#take care of whatever trouble she has#caused to you humans.",
+      "target": "别担心，今后就由我#来解决她给你们人类#惹下的一切麻烦。",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG232"
+    },
+    {
+      "kind": "text",
+      "source": "#Here, I'll send you home!",
+      "target": "#来，我送你回家！",
+      "script_names": [
+        "txt_rell"
+      ],
+      "script_indices": [
+        442
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG233"
+    },
+    {
+      "kind": "text",
+      "source": "#Upon killing the goddess of death, Momo#sealed the connection between the living realm#and Hell.",
+      "target": "#杀死死亡女神后，莫莫#封断了生者世界#与冥界之间的联系。",
+      "script_names": [
+        "txt_badending"
+      ],
+      "script_indices": [
+        443
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 goddess of death译作死亡女神，不与Underworld Queen职衔混写。",
+      "id": "DLG234"
+    },
+    {
+      "kind": "text",
+      "source": "#Upon killing the goddess of death, Dora#sealed the connection between the living realm#and Hell.",
+      "target": "#杀死死亡女神后，朵拉#封断了生者世界#与冥界之间的联系。",
+      "script_names": [
+        "txt_badending"
+      ],
+      "script_indices": [
+        443
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。 goddess of death译作死亡女神，不与Underworld Queen职衔混写。",
+      "id": "DLG235"
+    },
+    {
+      "kind": "text",
+      "source": "#New ghost apparitions ceased completely.",
+      "target": "#再也没有新的幽灵出现。",
+      "script_names": [
+        "txt_badending"
+      ],
+      "script_indices": [
+        443
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG236"
+    },
+    {
+      "kind": "text",
+      "source": "#However, the village of KoHo was still haunted#by the ghosts that remained, now filled with#frustration and despair.",
+      "target": "#然而，科霍村依旧受到#残留幽灵的侵扰，#它们如今满怀怨愤与绝望。",
+      "script_names": [
+        "txt_badending"
+      ],
+      "script_indices": [
+        443
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG237"
+    },
+    {
+      "kind": "text",
+      "source": "The priestesses didn't know what to do, and#tranquility was no longer present in the lives#of the villagers.",
+      "target": "巫女们束手无策，#村民的生活中#再也没有了安宁。",
+      "script_names": [
+        "txt_badending"
+      ],
+      "script_indices": [
+        443
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG238"
+    },
+    {
+      "kind": "text",
+      "source": "Would you like to save?#By doing so, you'll start a new journey from#the very beginning, with some changes.",
+      "target": "要保存吗？#保存后将从头开启新旅程，#其中会有一些变化。",
+      "script_names": [
+        "txt_ngplus"
+      ],
+      "script_indices": [
+        450
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG239"
+    },
+    {
+      "kind": "text",
+      "source": "#Game saved.",
+      "target": "#游戏已保存。",
+      "script_names": [
+        "txt_ngplus_yes"
+      ],
+      "script_indices": [
+        451
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG240"
+    },
+    {
+      "kind": "text",
+      "source": "#Alright, then!#See you next time!",
+      "target": "#那么，好吧！#下次再见！",
+      "script_names": [
+        "txt_ngplus_no"
+      ],
+      "script_indices": [
+        453
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG241"
+    },
+    {
+      "kind": "text",
+      "source": "#Oh my, you are quite the cutie.",
+      "target": "#哎呀，你可真是个小可爱。",
+      "script_names": [
+        "txt_rell2"
+      ],
+      "script_indices": [
+        469
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG242"
+    },
+    {
+      "kind": "text",
+      "source": "#Don't you think it's a bit dangerous#to wander around here?",
+      "target": "#你不觉得在这里乱逛，#有点危险吗？",
+      "script_names": [
+        "txt_rell2"
+      ],
+      "script_indices": [
+        469
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG243"
+    },
+    {
+      "kind": "text",
+      "source": "#You've got yourself in a very bad#situation, dear.",
+      "target": "#你可把自己陷进了#大麻烦里，亲爱的。",
+      "script_names": [
+        "txt_rell2"
+      ],
+      "script_indices": [
+        469
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG244"
+    },
+    {
+      "kind": "text",
+      "source": "#I won't have you priestesses#interrupt my fun!",
+      "target": "#我可不许你们这些巫女#坏了我的兴致！",
+      "script_names": [
+        "txt_rell2"
+      ],
+      "script_indices": [
+        469
+      ],
+      "notes": "简体中文草稿；待实机字体、排版及语境校验。",
+      "id": "DLG245"
+    }
+  ]
+}

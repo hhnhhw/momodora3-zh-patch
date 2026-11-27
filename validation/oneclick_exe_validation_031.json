@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "mode": "frozen_single_exe",
+  "tests": {
+    "single_exe_only_no_python_on_PATH": true,
+    "original_check_readonly": true,
+    "install_succeeded": true,
+    "patched_exe_exact": true,
+    "receipt_compatible_with_0_3": true,
+    "verify_succeeded": true,
+    "idempotent_install_no_rewrites": true,
+    "error_report_5": true,
+    "modified_patch_refuses_entire_uninstall": true,
+    "error_report_6": true,
+    "modified_patch_refuses_reinstall": true,
+    "uninstall_succeeded": true,
+    "only_additions_removed_and_save_unchanged": true,
+    "error_report_8": true,
+    "foreign_same_name_preserved": true,
+    "error_report_9": true,
+    "wrong_original_refused": true,
+    "error_report_10": true,
+    "missing_data_refused": true,
+    "error_report_11": true,
+    "missing_receipt_refused_without_deletion": true,
+    "original_install_unchanged": true
+  },
+  "count": 22,
+  "game_launched": false,
+  "original_game_modified": false,
+  "game_output_sha256": "2254eab0503331aafa9317167c32322f72aa7b0396719878f7bd3c358d492f98",
+  "installer_sha256": "985ef9251f2a029ac27fab8e96afbc2f6187632577b622f686a848f61918b2f7"
+}

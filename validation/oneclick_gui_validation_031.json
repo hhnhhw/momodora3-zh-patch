@@ -1,0 +1,21 @@
+{
+  "status": "gui_constructed",
+  "title": "莫莫多拉 III 简体中文汉化 · 安装器 0.3.1",
+  "buttons": [
+    "浏览…",
+    "检查原版",
+    "一键安装汉化",
+    "校验汉化",
+    "卸载补丁",
+    "打开游戏目录",
+    "Steam 启动说明",
+    "使用说明",
+    "运行时许可"
+  ],
+  "width": 820,
+  "height": 610,
+  "busy": false,
+  "frozen": true,
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "game_launched": false
+}

@@ -1,0 +1,95 @@
+{
+  "status": "draft_not_full_game_validated",
+  "entries": [
+    {
+      "source": "Empty",
+      "target": "空存档",
+      "kind": "ui"
+    },
+    {
+      "source": "SELECT YOUR CHARACTER",
+      "target": "选择角色",
+      "kind": "ui"
+    },
+    {
+      "source": "MOMO",
+      "target": "莫莫",
+      "kind": "ui"
+    },
+    {
+      "source": "DORA",
+      "target": "朵拉",
+      "kind": "ui"
+    },
+    {
+      "source": "####SELECT DIFFICULTY:",
+      "target": "####选择难度：",
+      "kind": "ui"
+    },
+    {
+      "source": "#####<Easy: starts with lots of HP, and HP regen.>",
+      "target": "#####〈简单：初始生命多，自动回复生命〉",
+      "kind": "ui"
+    },
+    {
+      "source": "#####<Normal: starts with more HP and more items.>",
+      "target": "#####〈普通：初始生命和物品较多〉",
+      "kind": "ui"
+    },
+    {
+      "source": "#####<Hard: starts with less HP and no items.>",
+      "target": "#####〈困难：初始生命少，不携带物品〉",
+      "kind": "ui"
+    },
+    {
+      "source": "[A] confirm        [S] cancel        [arrows] select",
+      "target": "[A] 确认    [S] 取消    [方向键] 选择",
+      "kind": "ui"
+    },
+    {
+      "source": "Save",
+      "target": "保存",
+      "kind": "ui"
+    },
+    {
+      "source": "Warp",
+      "target": "传送",
+      "kind": "ui"
+    },
+    {
+      "source": "Yes",
+      "target": "是",
+      "kind": "ui"
+    },
+    {
+      "source": "No",
+      "target": "否",
+      "kind": "ui"
+    },
+    {
+      "source": "Game Saved",
+      "target": "已保存",
+      "kind": "ui"
+    },
+    {
+      "source": "-PAUSE-",
+      "target": "-暂停-",
+      "kind": "ui"
+    },
+    {
+      "source": "-CONTROLS-",
+      "target": "-操作说明-",
+      "kind": "ui"
+    },
+    {
+      "source": "#To quit game, press F1",
+      "target": "#按 F1 退出游戏",
+      "kind": "ui"
+    },
+    {
+      "source": "#Arrows ------ move character#A ------ jump / confirm#S ------ attack#S (hold) ------ ranged attack#Shift ------ inventory#Enter ------ pause#Esc ------ quit",
+      "target": "#方向键：移动角色#A：跳跃／确认#S：攻击#按住 S：远程攻击#Shift：物品栏#Enter：暂停#Esc：退出",
+      "kind": "ui"
+    }
+  ]
+}
